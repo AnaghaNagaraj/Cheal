@@ -1,0 +1,6 @@
+Metric,Quantum,Classical,Better Model
+Image Accuracy,1.0,1.0,Tie
+AUC-ROC,0.9992,0.9992,Tie
+Mean IoU,0.9092,0.9052,Quantum
+Mean F1,0.9514,0.949,Quantum
+False Positive Rate,0.0,0.0,Tie

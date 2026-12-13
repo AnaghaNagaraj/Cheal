@@ -1,0 +1,145 @@
+md5_hash,kept_path,removed_path
+04428a163b604a07019d8add02bfd515,processed_dataset\test\normal\12 - Copy - Copy.png,processed_dataset\test\normal\12 - Copy.png
+04428a163b604a07019d8add02bfd515,processed_dataset\test\normal\12 - Copy - Copy.png,processed_dataset\train\normal\12 - Copy - Copy.png
+04428a163b604a07019d8add02bfd515,processed_dataset\test\normal\12 - Copy - Copy.png,processed_dataset\train\normal\12 - Copy.png
+04fb263ae7aa3a92145f34d13b3607a6,processed_dataset\train\normal\19 - Copy (3).png,processed_dataset\train\normal\19.png
+19e6f950c288d165487998ad9aa94e5a,processed_dataset\test\normal\12 - Copy (3).png,processed_dataset\train\normal\12 - Copy (3).png
+19e6f950c288d165487998ad9aa94e5a,processed_dataset\test\normal\12 - Copy (3).png,processed_dataset\train\normal\12.png
+1ef4adb65f581229f9b3baf7485d053e,processed_dataset\train\normal\2 - Copy (2) - Copy.png,processed_dataset\train\normal\2 - Copy (2).png
+1ef4adb65f581229f9b3baf7485d053e,processed_dataset\train\normal\2 - Copy (2) - Copy.png,processed_dataset\train\normal\2 - Copy - Copy.png
+1ef4adb65f581229f9b3baf7485d053e,processed_dataset\train\normal\2 - Copy (2) - Copy.png,processed_dataset\train\normal\2 - Copy.png
+221648f43258f08505a58bd153a19ea6,processed_dataset\train\normal\16 - Copy (2) - Copy.png,processed_dataset\train\normal\16 - Copy (2).png
+253933472751bd170d87c276fa1a64a7,processed_dataset\train\normal\19 - Copy (2) - Copy.png,processed_dataset\train\normal\19 - Copy (2).png
+2afd833545b077bfdf4ceaf1e03bae6b,processed_dataset\test\normal\7 - Copy (2) - Copy.png,processed_dataset\test\normal\7 - Copy (2).png
+2afd833545b077bfdf4ceaf1e03bae6b,processed_dataset\test\normal\7 - Copy (2) - Copy.png,processed_dataset\test\normal\7 - Copy - Copy.png
+2afd833545b077bfdf4ceaf1e03bae6b,processed_dataset\test\normal\7 - Copy (2) - Copy.png,processed_dataset\test\normal\7 - Copy.png
+2afd833545b077bfdf4ceaf1e03bae6b,processed_dataset\test\normal\7 - Copy (2) - Copy.png,processed_dataset\train\normal\7 - Copy (2) - Copy.png
+2afd833545b077bfdf4ceaf1e03bae6b,processed_dataset\test\normal\7 - Copy (2) - Copy.png,processed_dataset\train\normal\7 - Copy (2).png
+2afd833545b077bfdf4ceaf1e03bae6b,processed_dataset\test\normal\7 - Copy (2) - Copy.png,processed_dataset\train\normal\7 - Copy - Copy.png
+2afd833545b077bfdf4ceaf1e03bae6b,processed_dataset\test\normal\7 - Copy (2) - Copy.png,processed_dataset\train\normal\7 - Copy.png
+2afd833545b077bfdf4ceaf1e03bae6b,processed_dataset\test\normal\7 - Copy (2) - Copy.png,processed_dataset\valid\normal\7 - Copy (2).png
+30776608cbdb308d82c7b877595af3bd,processed_dataset\train\normal\3 - Copy (2) - Copy.png,processed_dataset\train\normal\3 - Copy (2).png
+30776608cbdb308d82c7b877595af3bd,processed_dataset\train\normal\3 - Copy (2) - Copy.png,processed_dataset\train\normal\3 - Copy - Copy.png
+30776608cbdb308d82c7b877595af3bd,processed_dataset\train\normal\3 - Copy (2) - Copy.png,processed_dataset\train\normal\3 - Copy.png
+3472aad5ab4411b143b3db3057382cbe,processed_dataset\train\adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib\ad16.png,processed_dataset\train\adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib\ad21.png
+3cb0de60e51617985b08937d3fd818f1,processed_dataset\train\normal\18 - Copy - Copy.png,processed_dataset\train\normal\18 - Copy.png
+40656cd9390708359c9d7eb9e4e6dcab,processed_dataset\test\normal\12 (2) - Copy.png,processed_dataset\test\normal\12 (2).png
+40656cd9390708359c9d7eb9e4e6dcab,processed_dataset\test\normal\12 (2) - Copy.png,processed_dataset\train\normal\12 (2) - Copy.png
+40656cd9390708359c9d7eb9e4e6dcab,processed_dataset\test\normal\12 (2) - Copy.png,processed_dataset\train\normal\12 (2).png
+44c665329102436aec2dec85df4e4e03,processed_dataset\train\normal\4 (2) - Copy.png,processed_dataset\train\normal\4 (2).png
+44c665329102436aec2dec85df4e4e03,processed_dataset\train\normal\4 (2) - Copy.png,processed_dataset\train\normal\4 - Copy (3).png
+44c665329102436aec2dec85df4e4e03,processed_dataset\train\normal\4 (2) - Copy.png,processed_dataset\train\normal\4.png
+44c665329102436aec2dec85df4e4e03,processed_dataset\train\normal\4 (2) - Copy.png,processed_dataset\valid\normal\4 (2).png
+467969848aed486852c3c896c59818cc,processed_dataset\test\normal\11 - Copy - Copy.png,processed_dataset\test\normal\11 - Copy.png
+467969848aed486852c3c896c59818cc,processed_dataset\test\normal\11 - Copy - Copy.png,processed_dataset\train\normal\11 - Copy - Copy.png
+467969848aed486852c3c896c59818cc,processed_dataset\test\normal\11 - Copy - Copy.png,processed_dataset\train\normal\11 - Copy.png
+4d17035a98fcf908b87949372f676aa7,processed_dataset\train\normal\20 - Copy (2) - Copy.png,processed_dataset\train\normal\20 - Copy (2).png
+500416d1de00d75946394cbab31111cd,processed_dataset\train\normal\21 - Copy (2) - Copy.png,processed_dataset\train\normal\21 - Copy (2).png
+500416d1de00d75946394cbab31111cd,processed_dataset\train\normal\21 - Copy (2) - Copy.png,processed_dataset\train\normal\21 - Copy - Copy.png
+500416d1de00d75946394cbab31111cd,processed_dataset\train\normal\21 - Copy (2) - Copy.png,processed_dataset\train\normal\21 - Copy.png
+50aa833b818c8a8bb9c298e30eb81d2f,processed_dataset\test\normal\8 (2) - Copy.png,processed_dataset\test\normal\8 (2).png
+50aa833b818c8a8bb9c298e30eb81d2f,processed_dataset\test\normal\8 (2) - Copy.png,processed_dataset\train\normal\8 (2) - Copy.png
+50aa833b818c8a8bb9c298e30eb81d2f,processed_dataset\test\normal\8 (2) - Copy.png,processed_dataset\train\normal\8 (2).png
+5f6ab0d40e4a97a55151b40cb8ac03b8,processed_dataset\train\normal\13 (2) - Copy.png,processed_dataset\train\normal\13 (2).png
+641391f5f67fcc543aa9db315c203386,processed_dataset\test\normal\10 - Copy (3).png,processed_dataset\test\normal\10.png
+641391f5f67fcc543aa9db315c203386,processed_dataset\test\normal\10 - Copy (3).png,processed_dataset\train\normal\10 - Copy (3).png
+641391f5f67fcc543aa9db315c203386,processed_dataset\test\normal\10 - Copy (3).png,processed_dataset\train\normal\10.png
+6c2129f375b8f1b1b0d3130419eba76e,processed_dataset\train\normal\16 (2) - Copy.png,processed_dataset\train\normal\16 (2).png
+7109a5d9d3d4ea2a4c15dbc9fab1f80b,processed_dataset\test\normal\6 - Copy (2) - Copy.png,processed_dataset\test\normal\6 - Copy (2).png
+7109a5d9d3d4ea2a4c15dbc9fab1f80b,processed_dataset\test\normal\6 - Copy (2) - Copy.png,processed_dataset\test\normal\6 - Copy.png
+7109a5d9d3d4ea2a4c15dbc9fab1f80b,processed_dataset\test\normal\6 - Copy (2) - Copy.png,processed_dataset\train\normal\6 - Copy (2) - Copy.png
+7109a5d9d3d4ea2a4c15dbc9fab1f80b,processed_dataset\test\normal\6 - Copy (2) - Copy.png,processed_dataset\train\normal\6 - Copy (2).png
+7109a5d9d3d4ea2a4c15dbc9fab1f80b,processed_dataset\test\normal\6 - Copy (2) - Copy.png,processed_dataset\train\normal\6 - Copy - Copy.png
+7109a5d9d3d4ea2a4c15dbc9fab1f80b,processed_dataset\test\normal\6 - Copy (2) - Copy.png,processed_dataset\train\normal\6 - Copy.png
+7109a5d9d3d4ea2a4c15dbc9fab1f80b,processed_dataset\test\normal\6 - Copy (2) - Copy.png,processed_dataset\valid\normal\6 - Copy (2) - Copy.png
+7109a5d9d3d4ea2a4c15dbc9fab1f80b,processed_dataset\test\normal\6 - Copy (2) - Copy.png,processed_dataset\valid\normal\6 - Copy.png
+72867b126066beab96be860ec9515dd7,processed_dataset\train\normal\19 (2) - Copy.png,processed_dataset\train\normal\19 (2).png
+73d79494494810085e1c0021d2037e2c,processed_dataset\test\normal\7 (2) - Copy.png,processed_dataset\test\normal\7 (2).png
+73d79494494810085e1c0021d2037e2c,processed_dataset\test\normal\7 (2) - Copy.png,processed_dataset\test\normal\7 - Copy (3).png
+73d79494494810085e1c0021d2037e2c,processed_dataset\test\normal\7 (2) - Copy.png,processed_dataset\test\normal\7.png
+73d79494494810085e1c0021d2037e2c,processed_dataset\test\normal\7 (2) - Copy.png,processed_dataset\train\normal\7 (2) - Copy.png
+73d79494494810085e1c0021d2037e2c,processed_dataset\test\normal\7 (2) - Copy.png,processed_dataset\train\normal\7 (2).png
+73d79494494810085e1c0021d2037e2c,processed_dataset\test\normal\7 (2) - Copy.png,processed_dataset\train\normal\7 - Copy (3).png
+73d79494494810085e1c0021d2037e2c,processed_dataset\test\normal\7 (2) - Copy.png,processed_dataset\train\normal\7.png
+73d79494494810085e1c0021d2037e2c,processed_dataset\test\normal\7 (2) - Copy.png,processed_dataset\valid\normal\7 - Copy (3).png
+73d79494494810085e1c0021d2037e2c,processed_dataset\test\normal\7 (2) - Copy.png,processed_dataset\valid\normal\7.png
+750f36cb11ae9898599fa48045b13daf,processed_dataset\train\normal\13 - Copy (3).png,processed_dataset\train\normal\13.png
+7645e1f7386e28545d90c67afdaefef0,processed_dataset\train\normal\17 (2) - Copy.png,processed_dataset\train\normal\17 (2).png
+76e4251e73bbfdec82b9c8a4cfc168ba,processed_dataset\test\normal\8 - Copy (2) - Copy.png,processed_dataset\test\normal\8 - Copy (2).png
+76e4251e73bbfdec82b9c8a4cfc168ba,processed_dataset\test\normal\8 - Copy (2) - Copy.png,processed_dataset\test\normal\8 - Copy - Copy.png
+76e4251e73bbfdec82b9c8a4cfc168ba,processed_dataset\test\normal\8 - Copy (2) - Copy.png,processed_dataset\test\normal\8 - Copy.png
+76e4251e73bbfdec82b9c8a4cfc168ba,processed_dataset\test\normal\8 - Copy (2) - Copy.png,processed_dataset\train\normal\8 - Copy (2) - Copy.png
+76e4251e73bbfdec82b9c8a4cfc168ba,processed_dataset\test\normal\8 - Copy (2) - Copy.png,processed_dataset\train\normal\8 - Copy (2).png
+76e4251e73bbfdec82b9c8a4cfc168ba,processed_dataset\test\normal\8 - Copy (2) - Copy.png,processed_dataset\train\normal\8 - Copy - Copy.png
+76e4251e73bbfdec82b9c8a4cfc168ba,processed_dataset\test\normal\8 - Copy (2) - Copy.png,processed_dataset\train\normal\8 - Copy.png
+81473d950410f787bb730e24295e9d94,processed_dataset\test\normal\8 - Copy (3).png,processed_dataset\test\normal\8.png
+81473d950410f787bb730e24295e9d94,processed_dataset\test\normal\8 - Copy (3).png,processed_dataset\train\normal\8 - Copy (3).png
+81473d950410f787bb730e24295e9d94,processed_dataset\test\normal\8 - Copy (3).png,processed_dataset\train\normal\8.png
+81473d950410f787bb730e24295e9d94,processed_dataset\test\normal\8 - Copy (3).png,processed_dataset\valid\normal\8 - Copy (3).png
+81ab38a1ebd14b25545919846faab87a,processed_dataset\train\normal\3 (2) - Copy.png,processed_dataset\train\normal\3 (2).png
+81ab38a1ebd14b25545919846faab87a,processed_dataset\train\normal\3 (2) - Copy.png,processed_dataset\train\normal\3 - Copy (3).png
+81ab38a1ebd14b25545919846faab87a,processed_dataset\train\normal\3 (2) - Copy.png,processed_dataset\train\normal\3.png
+86984ac879af9c282e7fab3d635dcce9,processed_dataset\train\normal\13 - Copy - Copy.png,processed_dataset\train\normal\13 - Copy.png
+8888644e40c7e3e3df9a3c11e7e81e0e,processed_dataset\test\normal\12 - Copy (2) - Copy.png,processed_dataset\test\normal\12 - Copy (2).png
+8888644e40c7e3e3df9a3c11e7e81e0e,processed_dataset\test\normal\12 - Copy (2) - Copy.png,processed_dataset\train\normal\12 - Copy (2) - Copy.png
+8888644e40c7e3e3df9a3c11e7e81e0e,processed_dataset\test\normal\12 - Copy (2) - Copy.png,processed_dataset\train\normal\12 - Copy (2).png
+8a003fbe9b2855fd61dc21c61bb323ab,processed_dataset\train\large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa\l4.png,processed_dataset\train\squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa\sq2.png
+8e6e64d85fca94b885c7f42d4882e1b0,processed_dataset\train\normal\16 - Copy - Copy.png,processed_dataset\train\normal\16 - Copy.png
+9060f18c0f4c6f381edf951debe29da9,processed_dataset\train\normal\18 (2) - Copy.png,processed_dataset\train\normal\18 (2).png
+91a418ee70bd17472cc23dea2b4e2f54,processed_dataset\test\normal\10 - Copy (2) - Copy.png,processed_dataset\test\normal\10 - Copy (2).png
+91a418ee70bd17472cc23dea2b4e2f54,processed_dataset\test\normal\10 - Copy (2) - Copy.png,processed_dataset\train\normal\10 - Copy (2) - Copy.png
+91a418ee70bd17472cc23dea2b4e2f54,processed_dataset\test\normal\10 - Copy (2) - Copy.png,processed_dataset\train\normal\10 - Copy (2).png
+946440277edd05c97cc94164f88ed284,processed_dataset\train\normal\5 (2) - Copy.png,processed_dataset\train\normal\5 (2).png
+946440277edd05c97cc94164f88ed284,processed_dataset\train\normal\5 (2) - Copy.png,processed_dataset\train\normal\5 - Copy (2) - Copy.png
+946440277edd05c97cc94164f88ed284,processed_dataset\train\normal\5 (2) - Copy.png,processed_dataset\train\normal\5 - Copy (2).png
+946440277edd05c97cc94164f88ed284,processed_dataset\train\normal\5 (2) - Copy.png,processed_dataset\train\normal\5 - Copy (3).png
+946440277edd05c97cc94164f88ed284,processed_dataset\train\normal\5 (2) - Copy.png,processed_dataset\train\normal\5 - Copy - Copy.png
+946440277edd05c97cc94164f88ed284,processed_dataset\train\normal\5 (2) - Copy.png,processed_dataset\train\normal\5 - Copy.png
+946440277edd05c97cc94164f88ed284,processed_dataset\train\normal\5 (2) - Copy.png,processed_dataset\train\normal\5.png
+946440277edd05c97cc94164f88ed284,processed_dataset\train\normal\5 (2) - Copy.png,processed_dataset\valid\normal\5.png
+a0747d05b3ebbb7b5279f7bb8a1c73cc,processed_dataset\train\normal\16 - Copy (3).png,processed_dataset\train\normal\16.png
+b1661c30546335b637c79c0f919bf23a,processed_dataset\train\normal\2 - Copy (3).png,processed_dataset\train\normal\2.png
+b7c7f72ac5260803bc914c9607f6c67b,processed_dataset\train\normal\2 (2) - Copy.png,processed_dataset\train\normal\2 (2).png
+b8d63eef38c4e2209d97a80e1198473f,processed_dataset\test\normal\11 - Copy (2) - Copy.png,processed_dataset\test\normal\11 - Copy (2).png
+b8d63eef38c4e2209d97a80e1198473f,processed_dataset\test\normal\11 - Copy (2) - Copy.png,processed_dataset\train\normal\11 - Copy (2) - Copy.png
+b8d63eef38c4e2209d97a80e1198473f,processed_dataset\test\normal\11 - Copy (2) - Copy.png,processed_dataset\train\normal\11 - Copy (2).png
+b95330fbd7918809a31b5891da5a9449,processed_dataset\train\normal\18 - Copy (3).png,processed_dataset\train\normal\18.png
+b9ea64b84b7246acbde922e78c0f3d95,processed_dataset\test\normal\10 - Copy - Copy.png,processed_dataset\test\normal\10 - Copy.png
+b9ea64b84b7246acbde922e78c0f3d95,processed_dataset\test\normal\10 - Copy - Copy.png,processed_dataset\train\normal\10 - Copy - Copy.png
+b9ea64b84b7246acbde922e78c0f3d95,processed_dataset\test\normal\10 - Copy - Copy.png,processed_dataset\train\normal\10 - Copy.png
+ba21a383e25b8d0d13b4172666214f83,processed_dataset\train\normal\17 - Copy (3).png,processed_dataset\train\normal\17.png
+bd30cc75bdf7685a6c64592950eed545,processed_dataset\train\normal\n7 (2) - Copy.png,processed_dataset\train\normal\n7 (2).png
+bd30cc75bdf7685a6c64592950eed545,processed_dataset\train\normal\n7 (2) - Copy.png,processed_dataset\train\normal\n7 - Copy.png
+bd30cc75bdf7685a6c64592950eed545,processed_dataset\train\normal\n7 (2) - Copy.png,processed_dataset\train\normal\n7.png
+c0f5d4c490dd33e88e8a7aa95530f884,processed_dataset\train\normal\4 - Copy (2) - Copy.png,processed_dataset\train\normal\4 - Copy (2).png
+c0f5d4c490dd33e88e8a7aa95530f884,processed_dataset\train\normal\4 - Copy (2) - Copy.png,processed_dataset\train\normal\4 - Copy - Copy.png
+c0f5d4c490dd33e88e8a7aa95530f884,processed_dataset\train\normal\4 - Copy (2) - Copy.png,processed_dataset\train\normal\4 - Copy.png
+c0f5d4c490dd33e88e8a7aa95530f884,processed_dataset\train\normal\4 - Copy (2) - Copy.png,processed_dataset\valid\normal\4 - Copy (2).png
+c80bc92bfbfc32643089b5d7b8ac2e60,processed_dataset\test\normal\10 (2) - Copy.png,processed_dataset\test\normal\10 (2).png
+c80bc92bfbfc32643089b5d7b8ac2e60,processed_dataset\test\normal\10 (2) - Copy.png,processed_dataset\train\normal\10 (2) - Copy.png
+c80bc92bfbfc32643089b5d7b8ac2e60,processed_dataset\test\normal\10 (2) - Copy.png,processed_dataset\train\normal\10 (2).png
+c98803a7294d738f47af93059f047b94,processed_dataset\test\normal\11 (2) - Copy.png,processed_dataset\test\normal\11 (2).png
+c98803a7294d738f47af93059f047b94,processed_dataset\test\normal\11 (2) - Copy.png,processed_dataset\train\normal\11 (2) - Copy.png
+c98803a7294d738f47af93059f047b94,processed_dataset\test\normal\11 (2) - Copy.png,processed_dataset\train\normal\11 (2).png
+d5f70fc5c2237d6416f2436c56e93186,processed_dataset\train\normal\17 - Copy (2) - Copy.png,processed_dataset\train\normal\17 - Copy (2).png
+daa58d29c1dc1cacba928ea35ceb4b07,processed_dataset\test\normal\11 - Copy (3).png,processed_dataset\test\normal\11.png
+daa58d29c1dc1cacba928ea35ceb4b07,processed_dataset\test\normal\11 - Copy (3).png,processed_dataset\train\normal\11 - Copy (3).png
+daa58d29c1dc1cacba928ea35ceb4b07,processed_dataset\test\normal\11 - Copy (3).png,processed_dataset\train\normal\11.png
+e1ab55a95a159a5e96f53117669586c2,processed_dataset\test\normal\6 (2) - Copy.png,processed_dataset\test\normal\6 (2).png
+e1ab55a95a159a5e96f53117669586c2,processed_dataset\test\normal\6 (2) - Copy.png,processed_dataset\test\normal\6 - Copy (3).png
+e1ab55a95a159a5e96f53117669586c2,processed_dataset\test\normal\6 (2) - Copy.png,processed_dataset\test\normal\6.png
+e1ab55a95a159a5e96f53117669586c2,processed_dataset\test\normal\6 (2) - Copy.png,processed_dataset\train\normal\6 (2) - Copy.png
+e1ab55a95a159a5e96f53117669586c2,processed_dataset\test\normal\6 (2) - Copy.png,processed_dataset\train\normal\6 (2).png
+e1ab55a95a159a5e96f53117669586c2,processed_dataset\test\normal\6 (2) - Copy.png,processed_dataset\train\normal\6 - Copy (3).png
+e1ab55a95a159a5e96f53117669586c2,processed_dataset\test\normal\6 (2) - Copy.png,processed_dataset\train\normal\6.png
+e1ab55a95a159a5e96f53117669586c2,processed_dataset\test\normal\6 (2) - Copy.png,processed_dataset\valid\normal\6 - Copy (3).png
+e2dd3121e0da0696495e61fbfeff6def,processed_dataset\train\normal\20 (2) - Copy.png,processed_dataset\train\normal\20 (2).png
+e2dd3121e0da0696495e61fbfeff6def,processed_dataset\train\normal\20 (2) - Copy.png,processed_dataset\train\normal\20 - Copy (3).png
+e2dd3121e0da0696495e61fbfeff6def,processed_dataset\train\normal\20 (2) - Copy.png,processed_dataset\train\normal\20.png
+e4630c651fc759a7bc69eda76ae42347,processed_dataset\train\squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa\sq3.png,processed_dataset\train\squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa\sq4.png
+f113caa9f72d946dd373c8fe57363b7e,processed_dataset\train\squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa\sq5.png,processed_dataset\train\squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa\sq6.png
+f407be3a0ccdaf7408e34246136046e3,processed_dataset\train\normal\13 - Copy (2) - Copy.png,processed_dataset\train\normal\13 - Copy (2).png
+fc8b6d3665db53f4ab8f887a1108de86,processed_dataset\train\normal\19 - Copy - Copy.png,processed_dataset\train\normal\19 - Copy.png
+fe5581a9c162cc9ef1b5edcff171871a,processed_dataset\train\normal\18 - Copy (2) - Copy.png,processed_dataset\train\normal\18 - Copy (2).png
+fecd2ff41badb95093bb678fd85e456c,processed_dataset\train\normal\17 - Copy - Copy.png,processed_dataset\train\normal\17 - Copy.png
+ff19e87322d2a2be4904ac32fc6fd71f,processed_dataset\train\normal\20 - Copy - Copy.png,processed_dataset\train\normal\20 - Copy.png

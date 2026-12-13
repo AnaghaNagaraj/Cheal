@@ -1,0 +1,989 @@
+Split,Class,Filename,Original Width,Original Height,Processed Width,Processed Height,Processed Path,Standard Class
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000041 (4).png,365,263,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000041 (4).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000000 (6).png,409,264,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000000 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000095 (6).png,395,303,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000095 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad3.png,263,192,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad3.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000029 (4).png,372,273,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000029 (4).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000041 (8).png,404,281,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000041 (8).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad10.png,1200,874,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad10.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000065 (9).png,406,253,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000065 (9).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000034 (6).png,409,273,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000034 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000050 (7).png,446,281,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000050 (7).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000067 (10).png,351,243,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000067 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000106 (10).png,345,245,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000106 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000083 (6).png,412,283,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000083 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000084 (3).png,381,237,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000084 (3).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000093 (10).png,361,220,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000093 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000021 (8).png,396,296,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000021 (8).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad7.png,172,130,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad7.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000042 (10).png,332,225,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000042 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000121 (9).png,354,268,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000121 (9).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000105.png,382,230,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000105.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000021 (3).png,387,258,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000021 (3).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000083 (3).png,349,266,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000083 (3).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000100 (10).png,338,243,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000100 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000096 (7).png,437,260,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000096 (7).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000020 (10).png,373,211,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000020 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000009 (3).png,373,272,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000009 (3).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000119 (10).png,386,235,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000119 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000087 (8).png,396,325,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000087 (8).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000016 (9).png,390,250,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000016 (9).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000091 (3).png,375,253,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000091 (3).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000068 (9).png,409,272,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000068 (9).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000022 (10).png,384,232,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000022 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000020 (5).png,413,305,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000020 (5).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000017 (8).png,423,242,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000017 (8).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000024 (7).png,449,310,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000024 (7).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000026 (10).png,338,258,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000026 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000066 (10).png,357,239,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000066 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000033 (9).png,385,263,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000033 (9).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000046 (5).png,430,254,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000046 (5).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000061.png,368,221,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000061.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000024 (6).png,393,320,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000024 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000050 (5).png,413,258,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000050 (5).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000101 (7).png,444,271,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000101 (7).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000041 (2).png,397,263,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000041 (2).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000091 (7).png,414,339,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000091 (7).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000054.png,368,202,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000054.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000054 (5).png,412,259,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000054 (5).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad22.png,223,164,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad22.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000085 (4).png,378,257,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000085 (4).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000072 (10).png,332,238,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000072 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000023 (7).png,439,250,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000023 (7).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000052 (10).png,327,231,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000052 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000027 (4).png,377,288,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000027 (4).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000084.png,369,227,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000084.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000022 (9).png,416,278,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000022 (9).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000104 (4).png,376,267,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000104 (4).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000055 (2).png,401,275,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000055 (2).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000098 (8).png,393,263,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000098 (8).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000035 (6).png,389,308,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000035 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad4.png,240,134,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad4.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000081 (2).png,421,256,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000081 (2).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000079 (6).png,385,304,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000079 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000020 (6).png,413,286,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000020 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000102 (3).png,344,268,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000102 (3).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad1.png,219,153,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad1.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000119 (4).png,445,314,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000119 (4).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000063 (5).png,423,247,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000063 (5).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000036 (7).png,439,255,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000036 (7).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000098 (5).png,418,218,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000098 (5).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000075 (5).png,415,271,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000075 (5).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000121 (10).png,365,300,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000121 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000023 (5).png,440,274,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000023 (5).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000051 (3).png,384,245,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000051 (3).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000031 (3).png,409,224,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000031 (3).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000018 (5).png,419,269,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000018 (5).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000050 (8).png,398,291,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000050 (8).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000058 (5).png,431,225,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000058 (5).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000069 (6).png,418,289,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000069 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000090 (2).png,416,284,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000090 (2).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000122.png,360,219,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000122.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000057.png,358,179,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000057.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000013 (8).png,384,328,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000013 (8).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad6.png,216,136,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad6.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000086 (8).png,404,257,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000086 (8).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad14.png,252,200,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad14.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000121.png,362,197,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000121.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad16.png,225,225,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad16.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad8.png,214,125,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad8.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000049 (9).png,390,274,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000049 (9).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad19.png,1200,802,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad19.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000022 (2).png,418,267,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000022 (2).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000102 (7).png,410,315,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000102 (7).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000048 (8).png,383,292,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000048 (8).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000032 (8).png,388,280,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000032 (8).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000102.png,380,224,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000102.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000066 (9).png,384,231,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000066 (9).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad5.png,241,172,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad5.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000019 (5).png,429,259,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000019 (5).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000084 (7).png,413,343,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000084 (7).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000054 (7).png,440,297,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000054 (7).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000107 (9).png,395,257,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000107 (9).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad11.png,221,147,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad11.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000071 (3).png,382,234,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000071 (3).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000093 (6).png,405,292,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000093 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000044 (10).png,348,222,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000044 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000092 (10).png,363,243,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000092 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000023 (10).png,345,244,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000023 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad13.png,206,154,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad13.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000067.png,386,198,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000067.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000074 (5).png,428,225,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000074 (5).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000093 (4).png,361,268,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000093 (4).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000048.png,376,203,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000048.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad17.png,224,161,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad17.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000026 (3).png,402,252,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000026 (3).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000103 (9).png,414,267,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000103 (9).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000005 (3).png,397,243,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000005 (3).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000056 (7).png,432,317,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000056 (7).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad21.png,225,225,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad21.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000057 (2).png,423,233,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000057 (2).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000030 (4).png,378,255,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000030 (4).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000077 (6).png,416,272,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000077 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000008 (10).png,377,220,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000008 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000027 (6).png,369,309,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000027 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000059 (7).png,424,302,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000059 (7).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000035 (8).png,420,243,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000035 (8).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000119 (5).png,397,309,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000119 (5).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000021 (6).png,391,295,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000021 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000087 (4).png,388,261,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000087 (4).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000080 (6).png,430,303,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000080 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000097 (3).png,357,264,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000097 (3).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000040 (10).png,309,248,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000040 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000065 (3).png,381,251,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000065 (3).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000044 (9).png,401,280,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000044 (9).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000017 (6).png,414,274,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000017 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000119 (6).png,420,225,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000119 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad2.png,223,143,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad2.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000014 (7).png,417,323,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000014 (7).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad20.png,212,170,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad20.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000015 (9).png,410,246,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000015 (9).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000051 (4).png,351,291,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000051 (4).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000080 (10).png,354,230,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000080 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000086 (3).png,392,251,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000086 (3).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000063 (7).png,446,296,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000063 (7).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000035 (4).png,368,249,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000035 (4).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000015 (4).png,386,232,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000015 (4).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000102 (2).png,426,255,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000102 (2).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000097 (2).png,428,222,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000097 (2).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000009 (7).png,449,288,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000009 (7).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000058 (4).png,372,276,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000058 (4).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000029 (9).png,393,269,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000029 (9).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000022 (8).png,410,313,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000022 (8).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000095.png,369,209,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000095.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000024.png,364,224,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000024.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad18.png,172,144,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad18.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000036 (6).png,403,272,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000036 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000025 (6).png,423,249,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000025 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000104 (10).png,325,241,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000104 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000049 (5).png,467,210,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000049 (5).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000065 (8).png,415,304,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000065 (8).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad15.png,609,374,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad15.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000085 (10).png,362,226,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000085 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000068 (3).png,380,263,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000068 (3).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000005 (9).png,392,244,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000005 (9).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000035 (5).png,419,285,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000035 (5).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000105 (3).png,361,251,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000105 (3).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000041 (7).png,450,303,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000041 (7).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000091.png,383,228,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000091.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000077 (9).png,395,259,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000077 (9).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000040 (5).png,438,236,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000040 (5).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000089 (8).png,377,320,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000089 (8).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000106 (4).png,373,263,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000106 (4).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000084 (2).png,422,230,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000084 (2).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000050 (3).png,357,263,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000050 (3).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000029 (5).png,429,245,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000029 (5).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000021 (4).png,377,284,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000021 (4).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000106 (8).png,383,318,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000106 (8).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000022.png,385,196,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000022.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000118 (6).png,380,325,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000118 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000097 (10).png,378,220,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000097 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000040 (3).png,374,244,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000040 (3).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad12.png,175,152,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad12.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000099 (7).png,445,279,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000099 (7).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000118 (4).png,438,326,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000118 (4).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000015 (10).png,341,247,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000015 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000068 (10).png,332,241,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000068 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000085 (7).png,424,325,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000085 (7).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000054 (6).png,421,261,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000054 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,ad9.png,172,110,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/ad9.png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000063 (3).png,414,235,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000063 (3).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000024 (10).png,349,239,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000024 (10).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000013 (4).png,389,276,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000013 (4).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000023 (9).png,400,240,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000023 (9).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000105 (4).png,394,252,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000105 (4).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000078 (6).png,388,303,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000078 (6).png,Adenocarcinoma
+train,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000021 (5).png,432,206,128,128,/content/processed_dataset/train/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000021 (5).png,Adenocarcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000041 (4).png,418,289,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000041 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000039 (4).png,435,266,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000039 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000068 (4).png,431,286,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000068 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000019 (3).png,439,258,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000019 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000031.png,361,277,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000031.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000066.png,369,288,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000066.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000017.png,394,266,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000017.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000062 (3).png,390,295,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000062 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000080.png,401,221,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000080.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000024 (2).png,453,186,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000024 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000104 (2).png,396,216,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000104 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000009 (4).png,423,267,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000009 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000057 (3).png,434,257,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000057 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000149.png,365,256,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000149.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000137.png,335,237,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000137.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000016 (4).png,412,279,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000016 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000105.png,365,303,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000105.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000068.png,386,277,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000068.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000009 (3).png,440,270,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000009 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,l3.png,217,147,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/l3.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000081.png,394,308,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000081.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000016 (3).png,414,251,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000016 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000093 (3).png,442,284,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000093 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000039 (3).png,430,254,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000039 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000023 (2).png,432,174,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000023 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000020 (4).png,412,297,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000020 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000055 (3).png,445,268,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000055 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000062.png,399,300,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000062.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,l6.png,168,122,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/l6.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000041.png,415,281,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000041.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,di1.png,630,630,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/di1.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000021.png,385,265,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000021.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000055.png,370,324,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000055.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000097.png,388,325,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000097.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000084.png,404,304,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000084.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000098 (4).png,441,293,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000098 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000071 (2).png,418,231,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000071 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000089.png,362,322,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000089.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000106 (2).png,380,231,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000106 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000033 (3).png,431,296,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000033 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000078 (4).png,426,316,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000078 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000095 (3).png,435,276,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000095 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000173.png,387,217,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000173.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000094 (2).png,388,248,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000094 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000063 (2).png,414,228,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000063 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000154.png,348,230,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000154.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000003 (3).png,437,258,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000003 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000027.png,381,231,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000027.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000042 (2).png,399,215,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000042 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000143.png,361,220,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000143.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000150.png,372,222,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000150.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000058 (3).png,420,282,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000058 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000057.png,367,306,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000057.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000133.png,387,211,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000133.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000094 (3).png,429,266,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000094 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000104.png,427,313,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000104.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000056 (4).png,429,271,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000056 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000078 (3).png,412,298,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000078 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000046.png,355,274,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000046.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000172.png,403,205,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000172.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000077.png,393,295,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000077.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000019 (4).png,444,241,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000019 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000040 (2).png,419,161,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000040 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000105 (2).png,403,193,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000105 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000055 (4).png,434,261,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000055 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,l1.png,225,225,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/l1.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000032.png,377,317,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000032.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,l4.png,240,210,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/l4.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000034 (2).png,411,211,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000034 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000020 (3).png,426,259,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000020 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000093 (4).png,410,292,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000093 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000026.png,382,291,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000026.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000002.png,423,213,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000002.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000159.png,411,223,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000159.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000043 (2).png,435,180,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000043 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000045.png,381,255,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000045.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000062 (4).png,377,350,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000062 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000047 (2).png,401,176,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000047 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,l5.png,425,404,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/l5.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000059 (3).png,426,260,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000059 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000051.png,372,249,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000051.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000041 (3).png,422,259,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000041 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000060.png,358,298,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000060.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000033 (4).png,423,287,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000033 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000010.png,369,281,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000010.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000056 (3).png,430,278,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000056 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000095 (4).png,399,314,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000095 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000015.png,401,266,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000015.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000027 (2).png,352,227,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000027 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000059 (4).png,425,273,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000059 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000106.png,405,298,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000106.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000026 (2).png,417,256,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000026 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000057 (4).png,437,262,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000057 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000066 (2).png,366,229,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000066 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000072 (2).png,410,220,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000072 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000097 (2).png,399,243,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000097 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000058 (4).png,421,276,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000058 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000095.png,406,239,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000095.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000094 (4).png,438,287,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000094 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000003 (4).png,443,260,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000003 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000031 (2).png,403,207,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000031 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000098 (3).png,425,279,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000098 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000095 (2).png,384,239,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000095 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000169.png,419,191,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000169.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000068 (3).png,414,284,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000068 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000076 (3).png,449,266,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000076 (3).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000018 (2).png,402,189,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000018 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000062 (2).png,361,245,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000062 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000063.png,406,312,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000063.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000084 (2).png,371,224,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000084 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,l2.png,218,156,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/l2.png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000065 (2).png,418,208,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000065 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000073 (2).png,410,196,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000073 (2).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000076 (4).png,436,261,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000076 (4).png,Large Cell Carcinoma
+train,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000069.png,378,306,128,128,/content/processed_dataset/train/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000069.png,Large Cell Carcinoma
+train,normal,16 - Copy.png,366,234,128,128,/content/processed_dataset/train/normal/16 - Copy.png,Normal
+train,normal,17 - Copy (3).png,543,475,128,128,/content/processed_dataset/train/normal/17 - Copy (3).png,Normal
+train,normal,7 - Copy.png,731,555,128,128,/content/processed_dataset/train/normal/7 - Copy.png,Normal
+train,normal,2 (2).png,619,479,128,128,/content/processed_dataset/train/normal/2 (2).png,Normal
+train,normal,5 - Copy - Copy.png,850,506,128,128,/content/processed_dataset/train/normal/5 - Copy - Copy.png,Normal
+train,normal,2 (2) - Copy.png,619,479,128,128,/content/processed_dataset/train/normal/2 (2) - Copy.png,Normal
+train,normal,13 - Copy (3).png,847,533,128,128,/content/processed_dataset/train/normal/13 - Copy (3).png,Normal
+train,normal,21 - Copy.png,629,491,128,128,/content/processed_dataset/train/normal/21 - Copy.png,Normal
+train,normal,2 - Copy - Copy.png,630,626,128,128,/content/processed_dataset/train/normal/2 - Copy - Copy.png,Normal
+train,normal,4 - Copy (3).png,617,481,128,128,/content/processed_dataset/train/normal/4 - Copy (3).png,Normal
+train,normal,7 (2).png,940,627,128,128,/content/processed_dataset/train/normal/7 (2).png,Normal
+train,normal,10 (2) - Copy.png,371,251,128,128,/content/processed_dataset/train/normal/10 (2) - Copy.png,Normal
+train,normal,21 - Copy (2).png,629,491,128,128,/content/processed_dataset/train/normal/21 - Copy (2).png,Normal
+train,normal,5 - Copy.png,850,506,128,128,/content/processed_dataset/train/normal/5 - Copy.png,Normal
+train,normal,20 (2).png,393,270,128,128,/content/processed_dataset/train/normal/20 (2).png,Normal
+train,normal,3 (2).png,443,344,128,128,/content/processed_dataset/train/normal/3 (2).png,Normal
+train,normal,16 - Copy (2).png,279,210,128,128,/content/processed_dataset/train/normal/16 - Copy (2).png,Normal
+train,normal,20 - Copy - Copy.png,393,270,128,128,/content/processed_dataset/train/normal/20 - Copy - Copy.png,Normal
+train,normal,16 - Copy - Copy.png,366,234,128,128,/content/processed_dataset/train/normal/16 - Copy - Copy.png,Normal
+train,normal,4 - Copy (2).png,615,495,128,128,/content/processed_dataset/train/normal/4 - Copy (2).png,Normal
+train,normal,12.png,619,481,128,128,/content/processed_dataset/train/normal/12.png,Normal
+train,normal,10 - Copy (2) - Copy.png,371,251,128,128,/content/processed_dataset/train/normal/10 - Copy (2) - Copy.png,Normal
+train,normal,7 - Copy - Copy.png,731,555,128,128,/content/processed_dataset/train/normal/7 - Copy - Copy.png,Normal
+train,normal,16 - Copy (3).png,366,234,128,128,/content/processed_dataset/train/normal/16 - Copy (3).png,Normal
+train,normal,5 - Copy (3).png,850,506,128,128,/content/processed_dataset/train/normal/5 - Copy (3).png,Normal
+train,normal,3 (2) - Copy.png,443,344,128,128,/content/processed_dataset/train/normal/3 (2) - Copy.png,Normal
+train,normal,10 - Copy - Copy.png,371,251,128,128,/content/processed_dataset/train/normal/10 - Copy - Copy.png,Normal
+train,normal,17 - Copy (2).png,453,425,128,128,/content/processed_dataset/train/normal/17 - Copy (2).png,Normal
+train,normal,2 - Copy (3).png,630,626,128,128,/content/processed_dataset/train/normal/2 - Copy (3).png,Normal
+train,normal,19 - Copy (2).png,478,356,128,128,/content/processed_dataset/train/normal/19 - Copy (2).png,Normal
+train,normal,7 - Copy (2).png,731,555,128,128,/content/processed_dataset/train/normal/7 - Copy (2).png,Normal
+train,normal,8 - Copy - Copy.png,800,577,128,128,/content/processed_dataset/train/normal/8 - Copy - Copy.png,Normal
+train,normal,12 (2) - Copy.png,619,481,128,128,/content/processed_dataset/train/normal/12 (2) - Copy.png,Normal
+train,normal,13 - Copy.png,847,533,128,128,/content/processed_dataset/train/normal/13 - Copy.png,Normal
+train,normal,19 - Copy (2) - Copy.png,478,356,128,128,/content/processed_dataset/train/normal/19 - Copy (2) - Copy.png,Normal
+train,normal,5 (2) - Copy.png,850,506,128,128,/content/processed_dataset/train/normal/5 (2) - Copy.png,Normal
+train,normal,18 (2).png,438,338,128,128,/content/processed_dataset/train/normal/18 (2).png,Normal
+train,normal,16 (2).png,366,234,128,128,/content/processed_dataset/train/normal/16 (2).png,Normal
+train,normal,8.png,800,577,128,128,/content/processed_dataset/train/normal/8.png,Normal
+train,normal,7.png,940,627,128,128,/content/processed_dataset/train/normal/7.png,Normal
+train,normal,3 - Copy (3).png,443,344,128,128,/content/processed_dataset/train/normal/3 - Copy (3).png,Normal
+train,normal,16 - Copy (2) - Copy.png,279,210,128,128,/content/processed_dataset/train/normal/16 - Copy (2) - Copy.png,Normal
+train,normal,13 (2).png,668,517,128,128,/content/processed_dataset/train/normal/13 (2).png,Normal
+train,normal,20 - Copy (2) - Copy.png,393,270,128,128,/content/processed_dataset/train/normal/20 - Copy (2) - Copy.png,Normal
+train,normal,5.png,850,506,128,128,/content/processed_dataset/train/normal/5.png,Normal
+train,normal,6 (2).png,800,552,128,128,/content/processed_dataset/train/normal/6 (2).png,Normal
+train,normal,19 (2).png,538,419,128,128,/content/processed_dataset/train/normal/19 (2).png,Normal
+train,normal,16.png,366,234,128,128,/content/processed_dataset/train/normal/16.png,Normal
+train,normal,8 (2).png,800,577,128,128,/content/processed_dataset/train/normal/8 (2).png,Normal
+train,normal,8 - Copy (3).png,800,577,128,128,/content/processed_dataset/train/normal/8 - Copy (3).png,Normal
+train,normal,n7 (2).png,600,475,128,128,/content/processed_dataset/train/normal/n7 (2).png,Normal
+train,normal,18.png,438,338,128,128,/content/processed_dataset/train/normal/18.png,Normal
+train,normal,13.png,847,533,128,128,/content/processed_dataset/train/normal/13.png,Normal
+train,normal,6.png,800,552,128,128,/content/processed_dataset/train/normal/6.png,Normal
+train,normal,13 - Copy (2).png,665,508,128,128,/content/processed_dataset/train/normal/13 - Copy (2).png,Normal
+train,normal,20 - Copy (2).png,393,270,128,128,/content/processed_dataset/train/normal/20 - Copy (2).png,Normal
+train,normal,11 - Copy (2).png,441,341,128,128,/content/processed_dataset/train/normal/11 - Copy (2).png,Normal
+train,normal,17 (2) - Copy.png,543,475,128,128,/content/processed_dataset/train/normal/17 (2) - Copy.png,Normal
+train,normal,20.png,393,270,128,128,/content/processed_dataset/train/normal/20.png,Normal
+train,normal,4 - Copy - Copy.png,615,495,128,128,/content/processed_dataset/train/normal/4 - Copy - Copy.png,Normal
+train,normal,11 (2).png,440,345,128,128,/content/processed_dataset/train/normal/11 (2).png,Normal
+train,normal,2 - Copy.png,630,626,128,128,/content/processed_dataset/train/normal/2 - Copy.png,Normal
+train,normal,8 - Copy.png,800,577,128,128,/content/processed_dataset/train/normal/8 - Copy.png,Normal
+train,normal,4.png,617,481,128,128,/content/processed_dataset/train/normal/4.png,Normal
+train,normal,17 - Copy - Copy.png,543,475,128,128,/content/processed_dataset/train/normal/17 - Copy - Copy.png,Normal
+train,normal,n7.png,600,475,128,128,/content/processed_dataset/train/normal/n7.png,Normal
+train,normal,18 - Copy (3).png,438,338,128,128,/content/processed_dataset/train/normal/18 - Copy (3).png,Normal
+train,normal,20 (2) - Copy.png,393,270,128,128,/content/processed_dataset/train/normal/20 (2) - Copy.png,Normal
+train,normal,2 - Copy (2).png,630,626,128,128,/content/processed_dataset/train/normal/2 - Copy (2).png,Normal
+train,normal,20 - Copy.png,393,270,128,128,/content/processed_dataset/train/normal/20 - Copy.png,Normal
+train,normal,2.png,630,626,128,128,/content/processed_dataset/train/normal/2.png,Normal
+train,normal,n7 (2) - Copy.png,600,475,128,128,/content/processed_dataset/train/normal/n7 (2) - Copy.png,Normal
+train,normal,11.png,440,345,128,128,/content/processed_dataset/train/normal/11.png,Normal
+train,normal,18 - Copy.png,438,338,128,128,/content/processed_dataset/train/normal/18 - Copy.png,Normal
+train,normal,11 - Copy.png,441,341,128,128,/content/processed_dataset/train/normal/11 - Copy.png,Normal
+train,normal,19 - Copy - Copy.png,538,419,128,128,/content/processed_dataset/train/normal/19 - Copy - Copy.png,Normal
+train,normal,19 - Copy.png,538,419,128,128,/content/processed_dataset/train/normal/19 - Copy.png,Normal
+train,normal,3 - Copy (2).png,443,344,128,128,/content/processed_dataset/train/normal/3 - Copy (2).png,Normal
+train,normal,12 - Copy - Copy.png,619,481,128,128,/content/processed_dataset/train/normal/12 - Copy - Copy.png,Normal
+train,normal,12 - Copy (2).png,586,462,128,128,/content/processed_dataset/train/normal/12 - Copy (2).png,Normal
+train,normal,6 - Copy.png,581,476,128,128,/content/processed_dataset/train/normal/6 - Copy.png,Normal
+train,normal,21 - Copy - Copy.png,629,491,128,128,/content/processed_dataset/train/normal/21 - Copy - Copy.png,Normal
+train,normal,11 - Copy (3).png,440,345,128,128,/content/processed_dataset/train/normal/11 - Copy (3).png,Normal
+train,normal,17 - Copy.png,543,475,128,128,/content/processed_dataset/train/normal/17 - Copy.png,Normal
+train,normal,17 - Copy (2) - Copy.png,453,425,128,128,/content/processed_dataset/train/normal/17 - Copy (2) - Copy.png,Normal
+train,normal,13 (2) - Copy.png,668,517,128,128,/content/processed_dataset/train/normal/13 (2) - Copy.png,Normal
+train,normal,6 - Copy - Copy.png,581,476,128,128,/content/processed_dataset/train/normal/6 - Copy - Copy.png,Normal
+train,normal,18 (2) - Copy.png,438,338,128,128,/content/processed_dataset/train/normal/18 (2) - Copy.png,Normal
+train,normal,12 (2).png,619,481,128,128,/content/processed_dataset/train/normal/12 (2).png,Normal
+train,normal,13 - Copy - Copy.png,847,533,128,128,/content/processed_dataset/train/normal/13 - Copy - Copy.png,Normal
+train,normal,10 (2).png,371,251,128,128,/content/processed_dataset/train/normal/10 (2).png,Normal
+train,normal,n7 - Copy.png,600,475,128,128,/content/processed_dataset/train/normal/n7 - Copy.png,Normal
+train,normal,4 - Copy (2) - Copy.png,615,495,128,128,/content/processed_dataset/train/normal/4 - Copy (2) - Copy.png,Normal
+train,normal,11 - Copy - Copy.png,441,341,128,128,/content/processed_dataset/train/normal/11 - Copy - Copy.png,Normal
+train,normal,10.png,371,251,128,128,/content/processed_dataset/train/normal/10.png,Normal
+train,normal,8 - Copy (2) - Copy.png,800,577,128,128,/content/processed_dataset/train/normal/8 - Copy (2) - Copy.png,Normal
+train,normal,4 - Copy.png,615,495,128,128,/content/processed_dataset/train/normal/4 - Copy.png,Normal
+train,normal,17.png,543,475,128,128,/content/processed_dataset/train/normal/17.png,Normal
+train,normal,18 - Copy (2) - Copy.png,438,338,128,128,/content/processed_dataset/train/normal/18 - Copy (2) - Copy.png,Normal
+train,normal,3.png,443,344,128,128,/content/processed_dataset/train/normal/3.png,Normal
+train,normal,21 - Copy (2) - Copy.png,629,491,128,128,/content/processed_dataset/train/normal/21 - Copy (2) - Copy.png,Normal
+train,normal,6 - Copy (2) - Copy.png,581,476,128,128,/content/processed_dataset/train/normal/6 - Copy (2) - Copy.png,Normal
+train,normal,8 - Copy (2).png,800,577,128,128,/content/processed_dataset/train/normal/8 - Copy (2).png,Normal
+train,normal,11 - Copy (2) - Copy.png,441,341,128,128,/content/processed_dataset/train/normal/11 - Copy (2) - Copy.png,Normal
+train,normal,5 (2).png,850,506,128,128,/content/processed_dataset/train/normal/5 (2).png,Normal
+train,normal,10 - Copy.png,371,251,128,128,/content/processed_dataset/train/normal/10 - Copy.png,Normal
+train,normal,12 - Copy.png,619,481,128,128,/content/processed_dataset/train/normal/12 - Copy.png,Normal
+train,normal,12 - Copy (3).png,619,481,128,128,/content/processed_dataset/train/normal/12 - Copy (3).png,Normal
+train,normal,2 - Copy (2) - Copy.png,630,626,128,128,/content/processed_dataset/train/normal/2 - Copy (2) - Copy.png,Normal
+train,normal,7 - Copy (3).png,940,627,128,128,/content/processed_dataset/train/normal/7 - Copy (3).png,Normal
+train,normal,3 - Copy (2) - Copy.png,443,344,128,128,/content/processed_dataset/train/normal/3 - Copy (2) - Copy.png,Normal
+train,normal,10 - Copy (2).png,371,251,128,128,/content/processed_dataset/train/normal/10 - Copy (2).png,Normal
+train,normal,4 (2).png,617,481,128,128,/content/processed_dataset/train/normal/4 (2).png,Normal
+train,normal,8 (2) - Copy.png,800,577,128,128,/content/processed_dataset/train/normal/8 (2) - Copy.png,Normal
+train,normal,6 - Copy (2).png,581,476,128,128,/content/processed_dataset/train/normal/6 - Copy (2).png,Normal
+train,normal,3 - Copy.png,443,344,128,128,/content/processed_dataset/train/normal/3 - Copy.png,Normal
+train,normal,5 - Copy (2) - Copy.png,850,506,128,128,/content/processed_dataset/train/normal/5 - Copy (2) - Copy.png,Normal
+train,normal,19.png,538,419,128,128,/content/processed_dataset/train/normal/19.png,Normal
+train,normal,13 - Copy (2) - Copy.png,665,508,128,128,/content/processed_dataset/train/normal/13 - Copy (2) - Copy.png,Normal
+train,normal,19 - Copy (3).png,538,419,128,128,/content/processed_dataset/train/normal/19 - Copy (3).png,Normal
+train,normal,11 (2) - Copy.png,440,345,128,128,/content/processed_dataset/train/normal/11 (2) - Copy.png,Normal
+train,normal,4 (2) - Copy.png,617,481,128,128,/content/processed_dataset/train/normal/4 (2) - Copy.png,Normal
+train,normal,10 - Copy (3).png,371,251,128,128,/content/processed_dataset/train/normal/10 - Copy (3).png,Normal
+train,normal,7 (2) - Copy.png,940,627,128,128,/content/processed_dataset/train/normal/7 (2) - Copy.png,Normal
+train,normal,6 (2) - Copy.png,800,552,128,128,/content/processed_dataset/train/normal/6 (2) - Copy.png,Normal
+train,normal,7 - Copy (2) - Copy.png,731,555,128,128,/content/processed_dataset/train/normal/7 - Copy (2) - Copy.png,Normal
+train,normal,18 - Copy (2).png,438,338,128,128,/content/processed_dataset/train/normal/18 - Copy (2).png,Normal
+train,normal,17 (2).png,543,475,128,128,/content/processed_dataset/train/normal/17 (2).png,Normal
+train,normal,20 - Copy (3).png,393,270,128,128,/content/processed_dataset/train/normal/20 - Copy (3).png,Normal
+train,normal,5 - Copy (2).png,850,506,128,128,/content/processed_dataset/train/normal/5 - Copy (2).png,Normal
+train,normal,3 - Copy - Copy.png,443,344,128,128,/content/processed_dataset/train/normal/3 - Copy - Copy.png,Normal
+train,normal,19 (2) - Copy.png,538,419,128,128,/content/processed_dataset/train/normal/19 (2) - Copy.png,Normal
+train,normal,18 - Copy - Copy.png,438,338,128,128,/content/processed_dataset/train/normal/18 - Copy - Copy.png,Normal
+train,normal,16 (2) - Copy.png,366,234,128,128,/content/processed_dataset/train/normal/16 (2) - Copy.png,Normal
+train,normal,12 - Copy (2) - Copy.png,586,462,128,128,/content/processed_dataset/train/normal/12 - Copy (2) - Copy.png,Normal
+train,normal,6 - Copy (3).png,800,552,128,128,/content/processed_dataset/train/normal/6 - Copy (3).png,Normal
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000041 (4).png,352,256,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000041 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000068 (4).png,357,217,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000068 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000009 (2).png,449,274,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000009 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000029 (4).png,347,272,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000029 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000066.png,367,194,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000066.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000096.png,368,259,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000096.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000067 (2).png,446,257,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000067 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000070.png,389,248,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000070.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000065 (7).png,400,308,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000065 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000088.png,354,263,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000088.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000077 (4).png,349,255,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000077 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000104 (2).png,388,284,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000104 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000120 (6).png,355,252,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000120 (6).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000050 (6).png,408,258,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000050 (6).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000091 (5).png,442,275,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000091 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000057 (3).png,429,270,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000057 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000083 (6).png,352,260,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000083 (6).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000084 (3).png,416,308,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000084 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000074 (6).png,426,255,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000074 (6).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000035.png,376,228,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000035.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000064 (4).png,397,226,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000064 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000058.png,376,263,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000058.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000054 (3).png,424,221,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000054 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000081 (6).png,429,316,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000081 (6).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000082 (3).png,381,284,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000082 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,sq5.png,282,179,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/sq5.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000057 (7).png,416,284,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000057 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000067 (3).png,404,311,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000067 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,sq1.png,289,174,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/sq1.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000078 (5).png,388,302,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000078 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000081.png,386,210,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000081.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000084 (5).png,429,295,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000084 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000050 (2).png,432,302,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000050 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,sq2.png,240,210,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/sq2.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000106 (6).png,404,240,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000106 (6).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000007 (4).png,337,272,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000007 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000016 (3).png,401,296,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000016 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000079 (5).png,378,269,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000079 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000060 (2).png,426,330,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000060 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000049 (3).png,374,303,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000049 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000024 (7).png,425,344,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000024 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000069 (2).png,400,314,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000069 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000062 (5).png,393,284,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000062 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000085.png,375,261,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000085.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000099 (2).png,456,269,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000099 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000055 (3).png,429,291,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000055 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000046 (5).png,436,292,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000046 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000091 (7).png,437,254,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000091 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000054.png,404,240,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000054.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000083 (7).png,442,276,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000083 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000120 (4).png,435,269,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000120 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000057 (6).png,401,254,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000057 (6).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,sq6.png,282,179,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/sq6.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000078.png,369,212,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000078.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000004 (5).png,413,311,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000004 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000028 (4).png,351,244,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000028 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000053 (6).png,421,294,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000053 (6).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000046 (6).png,419,241,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000046 (6).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000089 (4).png,364,249,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000089 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000055 (2).png,466,252,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000055 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000017 (4).png,327,286,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000017 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000083 (2).png,446,274,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000083 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000033.png,381,236,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000033.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000099 (3).png,438,248,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000099 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000006.png,396,209,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000006.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000082 (4).png,379,229,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000082 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000101 (3).png,428,288,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000101 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000062 (7).png,403,310,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000062 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000057 (5).png,429,299,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000057 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000051 (3).png,385,300,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000051 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000058 (5).png,422,328,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000058 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000083 (5).png,392,238,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000083 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000058 (3).png,422,293,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000058 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000002 (4).png,342,252,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000002 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000122.png,350,274,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000122.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000007.png,381,229,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000007.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000015 (7).png,438,302,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000015 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000028 (5).png,441,287,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000028 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000094 (3).png,389,295,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000094 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,sq3.png,265,190,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/sq3.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000104.png,371,226,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000104.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000121.png,376,237,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000121.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000056 (5).png,416,318,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000056 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000058 (7).png,413,302,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000058 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000038 (7).png,438,299,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000038 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000004 (7).png,409,328,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000004 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000052 (4).png,377,248,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000052 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000003.png,380,231,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000003.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000048 (5).png,414,307,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000048 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000013 (6).png,413,255,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000013 (6).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000084 (7).png,418,311,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000084 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000004 (4).png,376,222,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000004 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000071 (3).png,398,284,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000071 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000038 (2).png,434,329,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000038 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000032.png,343,268,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000032.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000081 (3).png,428,309,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000081 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000030 (2).png,420,297,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000030 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000074 (5).png,410,298,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000074 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000008 (3).png,437,280,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000008 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000048.png,398,214,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000048.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000073 (6).png,420,265,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000073 (6).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000065 (5).png,396,291,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000065 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000077 (2).png,416,308,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000077 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000046 (4).png,345,272,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000046 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000056 (7).png,420,320,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000056 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000103.png,339,260,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000103.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000002 (6).png,400,273,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000002 (6).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000046 (7).png,432,294,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000046 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000074 (7).png,425,307,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000074 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000043 (3).png,401,309,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000043 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000120 (2).png,427,297,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000120 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000105 (5).png,445,287,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000105 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000027 (2).png,456,302,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000027 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000067 (5).png,413,310,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000067 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000018 (6).png,413,262,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000018 (6).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000015 (5).png,430,261,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000015 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000106 (5).png,407,279,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000106 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000057 (4).png,390,218,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000057 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000066 (2).png,425,293,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000066 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000121 (2).png,426,313,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000121 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000063 (6).png,414,262,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000063 (6).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000036 (4).png,371,240,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000036 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000043.png,370,246,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000043.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000075.png,388,205,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000075.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000093.png,356,255,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000093.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000006 (4).png,363,270,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000006 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000028 (7).png,433,271,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000028 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000100 (4).png,341,268,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000100 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000105 (7).png,423,288,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000105 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000030 (7).png,435,313,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000030 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000090 (6).png,386,248,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000090 (6).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000030 (5).png,401,317,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000030 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000079.png,373,239,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000079.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000122 (3).png,444,243,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000122 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000067 (7).png,428,329,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000067 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000079 (7).png,409,225,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000079 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000038 (5).png,423,304,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000038 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000035 (5).png,404,300,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000035 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000070 (2).png,448,287,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000070 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,sq4.png,265,190,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/sq4.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000063.png,315,280,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000063.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000048 (7).png,405,329,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000048 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000106 (4).png,306,237,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000106 (4).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000037 (2).png,426,288,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000037 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000096 (2).png,439,279,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000096 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000077 (5).png,397,336,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000077 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000010 (6).png,416,242,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000010 (6).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000044 (2).png,442,304,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000044 (2).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000094.png,362,250,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000094.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000024 (5).png,402,309,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000024 (5).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000106 (7).png,425,301,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000106 (7).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000063 (3).png,430,295,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000063 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000053.png,351,288,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000053.png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000106 (3).png,420,282,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000106 (3).png,Squamous Cell Carcinoma
+train,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000078 (7).png,417,283,128,128,/content/processed_dataset/train/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000078 (7).png,Squamous Cell Carcinoma
+test,adenocarcinoma,000116 (9).png,406,364,128,128,/content/processed_dataset/test/adenocarcinoma/000116 (9).png,Adenocarcinoma
+test,adenocarcinoma,000132 (8).png,444,346,128,128,/content/processed_dataset/test/adenocarcinoma/000132 (8).png,Adenocarcinoma
+test,adenocarcinoma,000164 (5).png,430,359,128,128,/content/processed_dataset/test/adenocarcinoma/000164 (5).png,Adenocarcinoma
+test,adenocarcinoma,000118 (5).png,468,409,128,128,/content/processed_dataset/test/adenocarcinoma/000118 (5).png,Adenocarcinoma
+test,adenocarcinoma,000136 (8).png,475,394,128,128,/content/processed_dataset/test/adenocarcinoma/000136 (8).png,Adenocarcinoma
+test,adenocarcinoma,000166 (4).png,416,291,128,128,/content/processed_dataset/test/adenocarcinoma/000166 (4).png,Adenocarcinoma
+test,adenocarcinoma,000160 (4).png,438,314,128,128,/content/processed_dataset/test/adenocarcinoma/000160 (4).png,Adenocarcinoma
+test,adenocarcinoma,000160 (6).png,443,324,128,128,/content/processed_dataset/test/adenocarcinoma/000160 (6).png,Adenocarcinoma
+test,adenocarcinoma,000167 (8).png,406,372,128,128,/content/processed_dataset/test/adenocarcinoma/000167 (8).png,Adenocarcinoma
+test,adenocarcinoma,000136 (2).png,442,322,128,128,/content/processed_dataset/test/adenocarcinoma/000136 (2).png,Adenocarcinoma
+test,adenocarcinoma,000125 (8).png,468,354,128,128,/content/processed_dataset/test/adenocarcinoma/000125 (8).png,Adenocarcinoma
+test,adenocarcinoma,000141 (2).png,491,328,128,128,/content/processed_dataset/test/adenocarcinoma/000141 (2).png,Adenocarcinoma
+test,adenocarcinoma,000121 (7).png,454,347,128,128,/content/processed_dataset/test/adenocarcinoma/000121 (7).png,Adenocarcinoma
+test,adenocarcinoma,000109 (2).png,486,335,128,128,/content/processed_dataset/test/adenocarcinoma/000109 (2).png,Adenocarcinoma
+test,adenocarcinoma,000137 (8).png,498,402,128,128,/content/processed_dataset/test/adenocarcinoma/000137 (8).png,Adenocarcinoma
+test,adenocarcinoma,000129 (5).png,475,347,128,128,/content/processed_dataset/test/adenocarcinoma/000129 (5).png,Adenocarcinoma
+test,adenocarcinoma,000109 (5).png,456,406,128,128,/content/processed_dataset/test/adenocarcinoma/000109 (5).png,Adenocarcinoma
+test,adenocarcinoma,000115.png,484,264,128,128,/content/processed_dataset/test/adenocarcinoma/000115.png,Adenocarcinoma
+test,adenocarcinoma,000139 (9).png,485,331,128,128,/content/processed_dataset/test/adenocarcinoma/000139 (9).png,Adenocarcinoma
+test,adenocarcinoma,000155.png,471,276,128,128,/content/processed_dataset/test/adenocarcinoma/000155.png,Adenocarcinoma
+test,adenocarcinoma,000121 (6).png,429,314,128,128,/content/processed_dataset/test/adenocarcinoma/000121 (6).png,Adenocarcinoma
+test,adenocarcinoma,000153 (5).png,487,346,128,128,/content/processed_dataset/test/adenocarcinoma/000153 (5).png,Adenocarcinoma
+test,adenocarcinoma,000173 (7).png,450,373,128,128,/content/processed_dataset/test/adenocarcinoma/000173 (7).png,Adenocarcinoma
+test,adenocarcinoma,000113 (7).png,485,340,128,128,/content/processed_dataset/test/adenocarcinoma/000113 (7).png,Adenocarcinoma
+test,adenocarcinoma,000158 (5).png,478,367,128,128,/content/processed_dataset/test/adenocarcinoma/000158 (5).png,Adenocarcinoma
+test,adenocarcinoma,000133 (2).png,466,329,128,128,/content/processed_dataset/test/adenocarcinoma/000133 (2).png,Adenocarcinoma
+test,adenocarcinoma,000171.png,388,276,128,128,/content/processed_dataset/test/adenocarcinoma/000171.png,Adenocarcinoma
+test,adenocarcinoma,000138 (9).png,424,373,128,128,/content/processed_dataset/test/adenocarcinoma/000138 (9).png,Adenocarcinoma
+test,adenocarcinoma,000112 (2).png,464,328,128,128,/content/processed_dataset/test/adenocarcinoma/000112 (2).png,Adenocarcinoma
+test,adenocarcinoma,000157 (6).png,424,372,128,128,/content/processed_dataset/test/adenocarcinoma/000157 (6).png,Adenocarcinoma
+test,adenocarcinoma,000171 (5).png,457,430,128,128,/content/processed_dataset/test/adenocarcinoma/000171 (5).png,Adenocarcinoma
+test,adenocarcinoma,000146 (6).png,424,357,128,128,/content/processed_dataset/test/adenocarcinoma/000146 (6).png,Adenocarcinoma
+test,adenocarcinoma,000139 (5).png,482,314,128,128,/content/processed_dataset/test/adenocarcinoma/000139 (5).png,Adenocarcinoma
+test,adenocarcinoma,000166 (2).png,471,307,128,128,/content/processed_dataset/test/adenocarcinoma/000166 (2).png,Adenocarcinoma
+test,adenocarcinoma,000163 (3).png,385,262,128,128,/content/processed_dataset/test/adenocarcinoma/000163 (3).png,Adenocarcinoma
+test,adenocarcinoma,000125 (2).png,481,309,128,128,/content/processed_dataset/test/adenocarcinoma/000125 (2).png,Adenocarcinoma
+test,adenocarcinoma,000125 (4).png,452,307,128,128,/content/processed_dataset/test/adenocarcinoma/000125 (4).png,Adenocarcinoma
+test,adenocarcinoma,000158 (6).png,461,386,128,128,/content/processed_dataset/test/adenocarcinoma/000158 (6).png,Adenocarcinoma
+test,adenocarcinoma,000130 (6).png,447,294,128,128,/content/processed_dataset/test/adenocarcinoma/000130 (6).png,Adenocarcinoma
+test,adenocarcinoma,000163 (7).png,415,374,128,128,/content/processed_dataset/test/adenocarcinoma/000163 (7).png,Adenocarcinoma
+test,adenocarcinoma,000134 (9).png,450,329,128,128,/content/processed_dataset/test/adenocarcinoma/000134 (9).png,Adenocarcinoma
+test,adenocarcinoma,000177.png,506,281,128,128,/content/processed_dataset/test/adenocarcinoma/000177.png,Adenocarcinoma
+test,adenocarcinoma,000142.png,402,282,128,128,/content/processed_dataset/test/adenocarcinoma/000142.png,Adenocarcinoma
+test,adenocarcinoma,000139 (8).png,470,319,128,128,/content/processed_dataset/test/adenocarcinoma/000139 (8).png,Adenocarcinoma
+test,adenocarcinoma,000148 (3).png,488,331,128,128,/content/processed_dataset/test/adenocarcinoma/000148 (3).png,Adenocarcinoma
+test,adenocarcinoma,000119 (4).png,443,340,128,128,/content/processed_dataset/test/adenocarcinoma/000119 (4).png,Adenocarcinoma
+test,adenocarcinoma,000116 (5).png,454,356,128,128,/content/processed_dataset/test/adenocarcinoma/000116 (5).png,Adenocarcinoma
+test,adenocarcinoma,000118 (7).png,422,365,128,128,/content/processed_dataset/test/adenocarcinoma/000118 (7).png,Adenocarcinoma
+test,adenocarcinoma,000139.png,501,273,128,128,/content/processed_dataset/test/adenocarcinoma/000139.png,Adenocarcinoma
+test,adenocarcinoma,000123 (6).png,468,332,128,128,/content/processed_dataset/test/adenocarcinoma/000123 (6).png,Adenocarcinoma
+test,adenocarcinoma,000137 (2).png,417,322,128,128,/content/processed_dataset/test/adenocarcinoma/000137 (2).png,Adenocarcinoma
+test,adenocarcinoma,000122.png,416,284,128,128,/content/processed_dataset/test/adenocarcinoma/000122.png,Adenocarcinoma
+test,adenocarcinoma,000161 (4).png,476,386,128,128,/content/processed_dataset/test/adenocarcinoma/000161 (4).png,Adenocarcinoma
+test,adenocarcinoma,000165 (6).png,456,354,128,128,/content/processed_dataset/test/adenocarcinoma/000165 (6).png,Adenocarcinoma
+test,adenocarcinoma,000143 (5).png,438,319,128,128,/content/processed_dataset/test/adenocarcinoma/000143 (5).png,Adenocarcinoma
+test,adenocarcinoma,000121.png,434,277,128,128,/content/processed_dataset/test/adenocarcinoma/000121.png,Adenocarcinoma
+test,adenocarcinoma,000123 (4).png,415,301,128,128,/content/processed_dataset/test/adenocarcinoma/000123 (4).png,Adenocarcinoma
+test,adenocarcinoma,000109 (4).png,483,357,128,128,/content/processed_dataset/test/adenocarcinoma/000109 (4).png,Adenocarcinoma
+test,adenocarcinoma,000156 (4).png,446,339,128,128,/content/processed_dataset/test/adenocarcinoma/000156 (4).png,Adenocarcinoma
+test,adenocarcinoma,000158 (2).png,448,325,128,128,/content/processed_dataset/test/adenocarcinoma/000158 (2).png,Adenocarcinoma
+test,adenocarcinoma,000161 (5).png,434,342,128,128,/content/processed_dataset/test/adenocarcinoma/000161 (5).png,Adenocarcinoma
+test,adenocarcinoma,000108 (3).png,381,282,128,128,/content/processed_dataset/test/adenocarcinoma/000108 (3).png,Adenocarcinoma
+test,adenocarcinoma,000148.png,482,333,128,128,/content/processed_dataset/test/adenocarcinoma/000148.png,Adenocarcinoma
+test,adenocarcinoma,000173 (5).png,459,402,128,128,/content/processed_dataset/test/adenocarcinoma/000173 (5).png,Adenocarcinoma
+test,adenocarcinoma,000124 (9).png,496,336,128,128,/content/processed_dataset/test/adenocarcinoma/000124 (9).png,Adenocarcinoma
+test,adenocarcinoma,000146 (3).png,479,357,128,128,/content/processed_dataset/test/adenocarcinoma/000146 (3).png,Adenocarcinoma
+test,adenocarcinoma,000144 (5).png,471,309,128,128,/content/processed_dataset/test/adenocarcinoma/000144 (5).png,Adenocarcinoma
+test,adenocarcinoma,000166 (3).png,461,377,128,128,/content/processed_dataset/test/adenocarcinoma/000166 (3).png,Adenocarcinoma
+test,adenocarcinoma,000139 (6).png,498,362,128,128,/content/processed_dataset/test/adenocarcinoma/000139 (6).png,Adenocarcinoma
+test,adenocarcinoma,000132 (2).png,490,303,128,128,/content/processed_dataset/test/adenocarcinoma/000132 (2).png,Adenocarcinoma
+test,adenocarcinoma,000145 (9).png,460,341,128,128,/content/processed_dataset/test/adenocarcinoma/000145 (9).png,Adenocarcinoma
+test,adenocarcinoma,000148 (6).png,462,277,128,128,/content/processed_dataset/test/adenocarcinoma/000148 (6).png,Adenocarcinoma
+test,adenocarcinoma,000176 (2).png,434,319,128,128,/content/processed_dataset/test/adenocarcinoma/000176 (2).png,Adenocarcinoma
+test,adenocarcinoma,000158 (3).png,401,310,128,128,/content/processed_dataset/test/adenocarcinoma/000158 (3).png,Adenocarcinoma
+test,adenocarcinoma,000122 (4).png,450,350,128,128,/content/processed_dataset/test/adenocarcinoma/000122 (4).png,Adenocarcinoma
+test,adenocarcinoma,000149 (7).png,480,353,128,128,/content/processed_dataset/test/adenocarcinoma/000149 (7).png,Adenocarcinoma
+test,adenocarcinoma,000129.png,471,279,128,128,/content/processed_dataset/test/adenocarcinoma/000129.png,Adenocarcinoma
+test,adenocarcinoma,000157 (5).png,487,413,128,128,/content/processed_dataset/test/adenocarcinoma/000157 (5).png,Adenocarcinoma
+test,adenocarcinoma,000138 (6).png,475,331,128,128,/content/processed_dataset/test/adenocarcinoma/000138 (6).png,Adenocarcinoma
+test,adenocarcinoma,000168 (3).png,464,330,128,128,/content/processed_dataset/test/adenocarcinoma/000168 (3).png,Adenocarcinoma
+test,adenocarcinoma,000124 (6).png,474,332,128,128,/content/processed_dataset/test/adenocarcinoma/000124 (6).png,Adenocarcinoma
+test,adenocarcinoma,000149 (4).png,480,351,128,128,/content/processed_dataset/test/adenocarcinoma/000149 (4).png,Adenocarcinoma
+test,adenocarcinoma,000119 (5).png,475,397,128,128,/content/processed_dataset/test/adenocarcinoma/000119 (5).png,Adenocarcinoma
+test,adenocarcinoma,000172 (3).png,425,320,128,128,/content/processed_dataset/test/adenocarcinoma/000172 (3).png,Adenocarcinoma
+test,adenocarcinoma,000147.png,491,274,128,128,/content/processed_dataset/test/adenocarcinoma/000147.png,Adenocarcinoma
+test,adenocarcinoma,000132 (7).png,489,342,128,128,/content/processed_dataset/test/adenocarcinoma/000132 (7).png,Adenocarcinoma
+test,adenocarcinoma,000140.png,456,315,128,128,/content/processed_dataset/test/adenocarcinoma/000140.png,Adenocarcinoma
+test,adenocarcinoma,000151 (5).png,467,360,128,128,/content/processed_dataset/test/adenocarcinoma/000151 (5).png,Adenocarcinoma
+test,adenocarcinoma,000137 (4).png,494,349,128,128,/content/processed_dataset/test/adenocarcinoma/000137 (4).png,Adenocarcinoma
+test,adenocarcinoma,000133 (4).png,478,359,128,128,/content/processed_dataset/test/adenocarcinoma/000133 (4).png,Adenocarcinoma
+test,adenocarcinoma,000155 (4).png,487,341,128,128,/content/processed_dataset/test/adenocarcinoma/000155 (4).png,Adenocarcinoma
+test,adenocarcinoma,000119 (6).png,456,342,128,128,/content/processed_dataset/test/adenocarcinoma/000119 (6).png,Adenocarcinoma
+test,adenocarcinoma,000131 (2).png,483,362,128,128,/content/processed_dataset/test/adenocarcinoma/000131 (2).png,Adenocarcinoma
+test,adenocarcinoma,000120.png,456,322,128,128,/content/processed_dataset/test/adenocarcinoma/000120.png,Adenocarcinoma
+test,adenocarcinoma,000134 (2).png,465,322,128,128,/content/processed_dataset/test/adenocarcinoma/000134 (2).png,Adenocarcinoma
+test,adenocarcinoma,000143 (6).png,476,356,128,128,/content/processed_dataset/test/adenocarcinoma/000143 (6).png,Adenocarcinoma
+test,adenocarcinoma,000177 (4).png,388,369,128,128,/content/processed_dataset/test/adenocarcinoma/000177 (4).png,Adenocarcinoma
+test,adenocarcinoma,000167 (3).png,461,383,128,128,/content/processed_dataset/test/adenocarcinoma/000167 (3).png,Adenocarcinoma
+test,adenocarcinoma,000123 (9).png,443,356,128,128,/content/processed_dataset/test/adenocarcinoma/000123 (9).png,Adenocarcinoma
+test,adenocarcinoma,000127 (5).png,487,301,128,128,/content/processed_dataset/test/adenocarcinoma/000127 (5).png,Adenocarcinoma
+test,adenocarcinoma,000135 (5).png,477,318,128,128,/content/processed_dataset/test/adenocarcinoma/000135 (5).png,Adenocarcinoma
+test,adenocarcinoma,000126 (6).png,460,355,128,128,/content/processed_dataset/test/adenocarcinoma/000126 (6).png,Adenocarcinoma
+test,adenocarcinoma,000117.png,400,271,128,128,/content/processed_dataset/test/adenocarcinoma/000117.png,Adenocarcinoma
+test,adenocarcinoma,000114.png,439,260,128,128,/content/processed_dataset/test/adenocarcinoma/000114.png,Adenocarcinoma
+test,adenocarcinoma,000117 (8).png,409,280,128,128,/content/processed_dataset/test/adenocarcinoma/000117 (8).png,Adenocarcinoma
+test,adenocarcinoma,000174 (4).png,449,299,128,128,/content/processed_dataset/test/adenocarcinoma/000174 (4).png,Adenocarcinoma
+test,adenocarcinoma,000134.png,429,285,128,128,/content/processed_dataset/test/adenocarcinoma/000134.png,Adenocarcinoma
+test,adenocarcinoma,000144 (2).png,499,320,128,128,/content/processed_dataset/test/adenocarcinoma/000144 (2).png,Adenocarcinoma
+test,adenocarcinoma,000125 (6).png,483,417,128,128,/content/processed_dataset/test/adenocarcinoma/000125 (6).png,Adenocarcinoma
+test,adenocarcinoma,000125 (5).png,498,337,128,128,/content/processed_dataset/test/adenocarcinoma/000125 (5).png,Adenocarcinoma
+test,adenocarcinoma,000158.png,371,290,128,128,/content/processed_dataset/test/adenocarcinoma/000158.png,Adenocarcinoma
+test,adenocarcinoma,000128 (5).png,456,329,128,128,/content/processed_dataset/test/adenocarcinoma/000128 (5).png,Adenocarcinoma
+test,adenocarcinoma,000148 (8).png,424,275,128,128,/content/processed_dataset/test/adenocarcinoma/000148 (8).png,Adenocarcinoma
+test,adenocarcinoma,000115 (4).png,460,389,128,128,/content/processed_dataset/test/adenocarcinoma/000115 (4).png,Adenocarcinoma
+test,adenocarcinoma,000114 (5).png,379,309,128,128,/content/processed_dataset/test/adenocarcinoma/000114 (5).png,Adenocarcinoma
+test,adenocarcinoma,000117 (4).png,453,318,128,128,/content/processed_dataset/test/adenocarcinoma/000117 (4).png,Adenocarcinoma
+test,adenocarcinoma,000149 (2).png,438,309,128,128,/content/processed_dataset/test/adenocarcinoma/000149 (2).png,Adenocarcinoma
+test,adenocarcinoma,000116 (7).png,465,326,128,128,/content/processed_dataset/test/adenocarcinoma/000116 (7).png,Adenocarcinoma
+test,adenocarcinoma,000115 (8).png,444,320,128,128,/content/processed_dataset/test/adenocarcinoma/000115 (8).png,Adenocarcinoma
+test,adenocarcinoma,000132.png,432,277,128,128,/content/processed_dataset/test/adenocarcinoma/000132.png,Adenocarcinoma
+test,large.cell.carcinoma,000116.png,448,329,128,128,/content/processed_dataset/test/large.cell.carcinoma/000116.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000170.png,414,279,128,128,/content/processed_dataset/test/large.cell.carcinoma/000170.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000149.png,413,292,128,128,/content/processed_dataset/test/large.cell.carcinoma/000149.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000137.png,370,295,128,128,/content/processed_dataset/test/large.cell.carcinoma/000137.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000123.png,426,324,128,128,/content/processed_dataset/test/large.cell.carcinoma/000123.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000136 (2).png,443,324,128,128,/content/processed_dataset/test/large.cell.carcinoma/000136 (2).png,Large Cell Carcinoma
+test,large.cell.carcinoma,000127 (2).png,433,292,128,128,/content/processed_dataset/test/large.cell.carcinoma/000127 (2).png,Large Cell Carcinoma
+test,large.cell.carcinoma,000111 (2).png,417,296,128,128,/content/processed_dataset/test/large.cell.carcinoma/000111 (2).png,Large Cell Carcinoma
+test,large.cell.carcinoma,000155.png,420,320,128,128,/content/processed_dataset/test/large.cell.carcinoma/000155.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000148 (2).png,430,336,128,128,/content/processed_dataset/test/large.cell.carcinoma/000148 (2).png,Large Cell Carcinoma
+test,large.cell.carcinoma,000159 (2).png,445,330,128,128,/content/processed_dataset/test/large.cell.carcinoma/000159 (2).png,Large Cell Carcinoma
+test,large.cell.carcinoma,000160.png,442,280,128,128,/content/processed_dataset/test/large.cell.carcinoma/000160.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000133 (2).png,415,341,128,128,/content/processed_dataset/test/large.cell.carcinoma/000133 (2).png,Large Cell Carcinoma
+test,large.cell.carcinoma,000171.png,412,301,128,128,/content/processed_dataset/test/large.cell.carcinoma/000171.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000154 (2).png,454,311,128,128,/content/processed_dataset/test/large.cell.carcinoma/000154 (2).png,Large Cell Carcinoma
+test,large.cell.carcinoma,000118.png,434,245,128,128,/content/processed_dataset/test/large.cell.carcinoma/000118.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000173 (2).png,452,320,128,128,/content/processed_dataset/test/large.cell.carcinoma/000173 (2).png,Large Cell Carcinoma
+test,large.cell.carcinoma,000126.png,391,291,128,128,/content/processed_dataset/test/large.cell.carcinoma/000126.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000174.png,451,301,128,128,/content/processed_dataset/test/large.cell.carcinoma/000174.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000113 (2).png,405,297,128,128,/content/processed_dataset/test/large.cell.carcinoma/000113 (2).png,Large Cell Carcinoma
+test,large.cell.carcinoma,000162.png,406,325,128,128,/content/processed_dataset/test/large.cell.carcinoma/000162.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000110.png,438,308,128,128,/content/processed_dataset/test/large.cell.carcinoma/000110.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000173.png,444,299,128,128,/content/processed_dataset/test/large.cell.carcinoma/000173.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000172 (2).png,438,315,128,128,/content/processed_dataset/test/large.cell.carcinoma/000172 (2).png,Large Cell Carcinoma
+test,large.cell.carcinoma,000131.png,419,296,128,128,/content/processed_dataset/test/large.cell.carcinoma/000131.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000108.png,411,285,128,128,/content/processed_dataset/test/large.cell.carcinoma/000108.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000154.png,422,321,128,128,/content/processed_dataset/test/large.cell.carcinoma/000154.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000143.png,473,324,128,128,/content/processed_dataset/test/large.cell.carcinoma/000143.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000150.png,409,288,128,128,/content/processed_dataset/test/large.cell.carcinoma/000150.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000122.png,387,322,128,128,/content/processed_dataset/test/large.cell.carcinoma/000122.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000133.png,385,267,128,128,/content/processed_dataset/test/large.cell.carcinoma/000133.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000172.png,430,295,128,128,/content/processed_dataset/test/large.cell.carcinoma/000172.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000128.png,448,250,128,128,/content/processed_dataset/test/large.cell.carcinoma/000128.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000128 (2).png,384,310,128,128,/content/processed_dataset/test/large.cell.carcinoma/000128 (2).png,Large Cell Carcinoma
+test,large.cell.carcinoma,000148.png,397,286,128,128,/content/processed_dataset/test/large.cell.carcinoma/000148.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000147 (2).png,402,353,128,128,/content/processed_dataset/test/large.cell.carcinoma/000147 (2).png,Large Cell Carcinoma
+test,large.cell.carcinoma,000141.png,419,298,128,128,/content/processed_dataset/test/large.cell.carcinoma/000141.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000132 (2).png,422,332,128,128,/content/processed_dataset/test/large.cell.carcinoma/000132 (2).png,Large Cell Carcinoma
+test,large.cell.carcinoma,000113.png,395,314,128,128,/content/processed_dataset/test/large.cell.carcinoma/000113.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000159.png,396,287,128,128,/content/processed_dataset/test/large.cell.carcinoma/000159.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000130.png,410,253,128,128,/content/processed_dataset/test/large.cell.carcinoma/000130.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000115 (2).png,430,331,128,128,/content/processed_dataset/test/large.cell.carcinoma/000115 (2).png,Large Cell Carcinoma
+test,large.cell.carcinoma,000131 (2).png,430,278,128,128,/content/processed_dataset/test/large.cell.carcinoma/000131 (2).png,Large Cell Carcinoma
+test,large.cell.carcinoma,000120.png,469,345,128,128,/content/processed_dataset/test/large.cell.carcinoma/000120.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000138 (2).png,412,337,128,128,/content/processed_dataset/test/large.cell.carcinoma/000138 (2).png,Large Cell Carcinoma
+test,large.cell.carcinoma,000169.png,412,232,128,128,/content/processed_dataset/test/large.cell.carcinoma/000169.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000114.png,402,322,128,128,/content/processed_dataset/test/large.cell.carcinoma/000114.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000163.png,440,311,128,128,/content/processed_dataset/test/large.cell.carcinoma/000163.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000124 (2).png,439,339,128,128,/content/processed_dataset/test/large.cell.carcinoma/000124 (2).png,Large Cell Carcinoma
+test,large.cell.carcinoma,000158.png,383,316,128,128,/content/processed_dataset/test/large.cell.carcinoma/000158.png,Large Cell Carcinoma
+test,large.cell.carcinoma,000111.png,395,305,128,128,/content/processed_dataset/test/large.cell.carcinoma/000111.png,Large Cell Carcinoma
+test,normal,7 - Copy.png,731,555,128,128,/content/processed_dataset/test/normal/7 - Copy.png,Normal
+test,normal,7 (2).png,940,627,128,128,/content/processed_dataset/test/normal/7 (2).png,Normal
+test,normal,10 (2) - Copy.png,371,251,128,128,/content/processed_dataset/test/normal/10 (2) - Copy.png,Normal
+test,normal,10 - Copy (2) - Copy.png,371,251,128,128,/content/processed_dataset/test/normal/10 - Copy (2) - Copy.png,Normal
+test,normal,7 - Copy - Copy.png,731,555,128,128,/content/processed_dataset/test/normal/7 - Copy - Copy.png,Normal
+test,normal,10 - Copy - Copy.png,371,251,128,128,/content/processed_dataset/test/normal/10 - Copy - Copy.png,Normal
+test,normal,21.png,629,491,128,128,/content/processed_dataset/test/normal/21.png,Normal
+test,normal,24 - Copy.png,773,523,128,128,/content/processed_dataset/test/normal/24 - Copy.png,Normal
+test,normal,7 - Copy (2).png,731,555,128,128,/content/processed_dataset/test/normal/7 - Copy (2).png,Normal
+test,normal,8 - Copy - Copy.png,800,577,128,128,/content/processed_dataset/test/normal/8 - Copy - Copy.png,Normal
+test,normal,12 (2) - Copy.png,619,481,128,128,/content/processed_dataset/test/normal/12 (2) - Copy.png,Normal
+test,normal,8.png,800,577,128,128,/content/processed_dataset/test/normal/8.png,Normal
+test,normal,7.png,940,627,128,128,/content/processed_dataset/test/normal/7.png,Normal
+test,normal,6 (2).png,800,552,128,128,/content/processed_dataset/test/normal/6 (2).png,Normal
+test,normal,8 (2).png,800,577,128,128,/content/processed_dataset/test/normal/8 (2).png,Normal
+test,normal,8 - Copy (3).png,800,577,128,128,/content/processed_dataset/test/normal/8 - Copy (3).png,Normal
+test,normal,6.png,800,552,128,128,/content/processed_dataset/test/normal/6.png,Normal
+test,normal,11 - Copy (2).png,441,341,128,128,/content/processed_dataset/test/normal/11 - Copy (2).png,Normal
+test,normal,25.png,700,700,128,128,/content/processed_dataset/test/normal/25.png,Normal
+test,normal,11 (2).png,440,345,128,128,/content/processed_dataset/test/normal/11 (2).png,Normal
+test,normal,8 - Copy.png,800,577,128,128,/content/processed_dataset/test/normal/8 - Copy.png,Normal
+test,normal,11.png,440,345,128,128,/content/processed_dataset/test/normal/11.png,Normal
+test,normal,normal - Copy.png,607,465,128,128,/content/processed_dataset/test/normal/normal - Copy.png,Normal
+test,normal,11 - Copy.png,441,341,128,128,/content/processed_dataset/test/normal/11 - Copy.png,Normal
+test,normal,normal.png,627,630,128,128,/content/processed_dataset/test/normal/normal.png,Normal
+test,normal,12 - Copy - Copy.png,619,481,128,128,/content/processed_dataset/test/normal/12 - Copy - Copy.png,Normal
+test,normal,12 - Copy (2).png,586,462,128,128,/content/processed_dataset/test/normal/12 - Copy (2).png,Normal
+test,normal,6 - Copy.png,581,476,128,128,/content/processed_dataset/test/normal/6 - Copy.png,Normal
+test,normal,11 - Copy (3).png,440,345,128,128,/content/processed_dataset/test/normal/11 - Copy (3).png,Normal
+test,normal,12 (2).png,619,481,128,128,/content/processed_dataset/test/normal/12 (2).png,Normal
+test,normal,10 (2).png,371,251,128,128,/content/processed_dataset/test/normal/10 (2).png,Normal
+test,normal,11 - Copy - Copy.png,441,341,128,128,/content/processed_dataset/test/normal/11 - Copy - Copy.png,Normal
+test,normal,10.png,371,251,128,128,/content/processed_dataset/test/normal/10.png,Normal
+test,normal,8 - Copy (2) - Copy.png,800,577,128,128,/content/processed_dataset/test/normal/8 - Copy (2) - Copy.png,Normal
+test,normal,6 - Copy (2) - Copy.png,581,476,128,128,/content/processed_dataset/test/normal/6 - Copy (2) - Copy.png,Normal
+test,normal,8 - Copy (2).png,800,577,128,128,/content/processed_dataset/test/normal/8 - Copy (2).png,Normal
+test,normal,11 - Copy (2) - Copy.png,441,341,128,128,/content/processed_dataset/test/normal/11 - Copy (2) - Copy.png,Normal
+test,normal,10 - Copy.png,371,251,128,128,/content/processed_dataset/test/normal/10 - Copy.png,Normal
+test,normal,12 - Copy.png,619,481,128,128,/content/processed_dataset/test/normal/12 - Copy.png,Normal
+test,normal,12 - Copy (3).png,619,481,128,128,/content/processed_dataset/test/normal/12 - Copy (3).png,Normal
+test,normal,7 - Copy (3).png,940,627,128,128,/content/processed_dataset/test/normal/7 - Copy (3).png,Normal
+test,normal,22.png,360,263,128,128,/content/processed_dataset/test/normal/22.png,Normal
+test,normal,10 - Copy (2).png,371,251,128,128,/content/processed_dataset/test/normal/10 - Copy (2).png,Normal
+test,normal,24.png,773,523,128,128,/content/processed_dataset/test/normal/24.png,Normal
+test,normal,8 (2) - Copy.png,800,577,128,128,/content/processed_dataset/test/normal/8 (2) - Copy.png,Normal
+test,normal,6 - Copy (2).png,581,476,128,128,/content/processed_dataset/test/normal/6 - Copy (2).png,Normal
+test,normal,11 (2) - Copy.png,440,345,128,128,/content/processed_dataset/test/normal/11 (2) - Copy.png,Normal
+test,normal,10 - Copy (3).png,371,251,128,128,/content/processed_dataset/test/normal/10 - Copy (3).png,Normal
+test,normal,23.png,676,500,128,128,/content/processed_dataset/test/normal/23.png,Normal
+test,normal,7 (2) - Copy.png,940,627,128,128,/content/processed_dataset/test/normal/7 (2) - Copy.png,Normal
+test,normal,6 (2) - Copy.png,800,552,128,128,/content/processed_dataset/test/normal/6 (2) - Copy.png,Normal
+test,normal,7 - Copy (2) - Copy.png,731,555,128,128,/content/processed_dataset/test/normal/7 - Copy (2) - Copy.png,Normal
+test,normal,12 - Copy (2) - Copy.png,586,462,128,128,/content/processed_dataset/test/normal/12 - Copy (2) - Copy.png,Normal
+test,normal,6 - Copy (3).png,800,552,128,128,/content/processed_dataset/test/normal/6 - Copy (3).png,Normal
+test,squamous.cell.carcinoma,000114 (3).png,453,302,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000114 (3).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000156 (2).png,437,308,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000156 (2).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000155 (3).png,466,358,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000155 (3).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000167 (2).png,389,282,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000167 (2).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000121 (5).png,446,352,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000121 (5).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000170 (2).png,437,311,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000170 (2).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000164 (5).png,461,330,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000164 (5).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000166 (4).png,393,328,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000166 (4).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000137.png,387,338,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000137.png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000160 (4).png,433,324,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000160 (4).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000117 (5).png,482,329,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000117 (5).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000141 (2).png,417,284,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000141 (2).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000127 (2).png,385,302,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000127 (2).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000124 (4).png,427,319,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000124 (4).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000177 (3).png,462,370,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000177 (3).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000124 (5).png,451,340,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000124 (5).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000117 (3).png,429,353,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000117 (3).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000153.png,397,311,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000153.png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000151 (6).png,450,329,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000151 (6).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000155.png,373,336,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000155.png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000153 (4).png,409,311,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000153 (4).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000129 (2).png,365,322,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000129 (2).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000133 (2).png,384,302,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000133 (2).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000158 (4).png,423,311,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000158 (4).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000141 (4).png,417,334,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000141 (4).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000157 (6).png,420,323,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000157 (6).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000114 (2).png,411,322,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000114 (2).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000146 (6).png,393,352,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000146 (6).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000139 (5).png,479,327,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000139 (5).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000154 (2).png,385,313,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000154 (2).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000125 (2).png,376,309,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000125 (2).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000158 (6).png,411,350,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000158 (6).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000162 (2).png,403,303,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000162 (2).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000136 (4).png,447,319,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000136 (4).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000124.png,400,323,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000124.png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000117 (2).png,419,295,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000117 (2).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000148 (3).png,419,354,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000148 (3).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000120 (5).png,444,368,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000120 (5).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000162.png,369,342,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000162.png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000119 (4).png,457,324,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000119 (4).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000116 (5).png,475,341,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000116 (5).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000163 (4).png,402,314,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000163 (4).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000148 (4).png,409,322,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000148 (4).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000163 (6).png,416,332,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000163 (6).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000122.png,413,323,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000122.png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000132 (4).png,431,331,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000132 (4).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000126 (4).png,455,315,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000126 (4).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000121.png,427,296,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000121.png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000151.png,374,329,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000151.png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000127.png,419,334,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000127.png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000108 (6).png,488,339,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000108 (6).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000142 (6).png,448,326,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000142 (6).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000122 (6).png,454,318,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000122 (6).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000145 (6).png,445,347,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000145 (6).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000163 (5).png,464,355,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000163 (5).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000154 (3).png,421,365,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000154 (3).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000168 (2).png,369,313,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000168 (2).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000144 (5).png,480,341,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000144 (5).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000139 (6).png,422,355,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000139 (6).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000174 (3).png,408,372,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000174 (3).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000142 (5).png,476,337,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000142 (5).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000153 (3).png,408,355,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000153 (3).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000115 (5).png,447,330,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000115 (5).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000149 (4).png,423,311,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000149 (4).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000112.png,434,337,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000112.png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000130 (4).png,419,317,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000130 (4).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000172 (6).png,405,361,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000172 (6).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000120 (2).png,383,310,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000120 (2).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000159 (5).png,460,341,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000159 (5).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000110 (2).png,425,314,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000110 (2).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000135.png,426,304,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000135.png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000139 (4).png,415,299,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000139 (4).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000120 (3).png,450,356,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000120 (3).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000169 (6).png,424,326,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000169 (6).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000134 (5).png,485,339,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000134 (5).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000133 (3).png,424,357,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000133 (3).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000129 (6).png,450,335,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000129 (6).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000131 (6).png,417,341,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000131 (6).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000136 (6).png,439,334,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000136 (6).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000154 (4).png,435,300,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000154 (4).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000125 (6).png,419,329,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000125 (6).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000119.png,411,326,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000119.png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000118 (4).png,456,319,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000118 (4).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000127 (6).png,450,351,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000127 (6).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000137 (3).png,446,354,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000137 (3).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000115 (4).png,424,326,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000115 (4).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000111.png,409,334,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000111.png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000135 (4).png,450,301,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000135 (4).png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000125.png,414,351,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000125.png,Squamous Cell Carcinoma
+test,squamous.cell.carcinoma,000118 (3).png,397,349,128,128,/content/processed_dataset/test/squamous.cell.carcinoma/000118 (3).png,Squamous Cell Carcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000116 (9).png,353,216,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000116 (9).png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000111 (2).png,394,275,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000111 (2).png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000115.png,345,192,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000115.png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000116 (3).png,421,246,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000116 (3).png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000115 (9).png,356,258,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000115 (9).png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000110 (7).png,381,219,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000110 (7).png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000113 (3).png,431,245,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000113 (3).png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000112 (2).png,377,251,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000112 (2).png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000112 (9).png,338,269,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000112 (9).png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000109 (3).png,439,264,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000109 (3).png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000108 (8).png,395,247,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000108 (8).png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000117 (6).png,408,242,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000117 (6).png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000116 (5).png,379,299,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000116 (5).png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000114 (10).png,358,253,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000114 (10).png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000109 (4).png,424,335,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000109 (4).png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000113.png,374,182,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000113.png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000115 (2).png,359,252,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000115 (2).png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000115 (5).png,408,249,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000115 (5).png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000108 (7).png,315,245,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000108 (7).png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000116 (8).png,409,274,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000116 (8).png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000109 (8).png,406,256,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000109 (8).png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000117.png,388,235,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000117.png,Adenocarcinoma
+valid,adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib,000114.png,361,202,128,128,/content/processed_dataset/valid/adenocarcinoma_left.lower.lobe_T2_N0_M0_Ib/000114.png,Adenocarcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000116.png,369,267,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000116.png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000118 (2).png,409,202,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000118 (2).png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000111 (2).png,342,232,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000111 (2).png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000115.png,390,297,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000115.png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000126.png,358,220,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000126.png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000113 (2).png,337,210,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000113 (2).png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000110.png,346,265,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000110.png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000131.png,338,238,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000131.png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000108.png,353,274,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000108.png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000122.png,355,273,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000122.png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000128.png,396,209,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000128.png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000113.png,393,213,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000113.png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000108 (2).png,386,205,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000108 (2).png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000130.png,401,213,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000130.png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000112.png,370,181,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000112.png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000110 (2).png,385,251,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000110 (2).png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000109.png,345,255,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000109.png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000120.png,391,247,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000120.png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000115 (3).png,399,279,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000115 (3).png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000114.png,376,259,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000114.png,Large Cell Carcinoma
+valid,large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa,000111.png,413,237,128,128,/content/processed_dataset/valid/large.cell.carcinoma_left.hilum_T2_N2_M0_IIIa/000111.png,Large Cell Carcinoma
+valid,normal,004162_01_01_150.png,512,512,128,128,/content/processed_dataset/valid/normal/004162_01_01_150.png,Normal
+valid,normal,4 - Copy (2).png,615,495,128,128,/content/processed_dataset/valid/normal/4 - Copy (2).png,Normal
+valid,normal,7 - Copy (2).png,731,555,128,128,/content/processed_dataset/valid/normal/7 - Copy (2).png,Normal
+valid,normal,7.png,940,627,128,128,/content/processed_dataset/valid/normal/7.png,Normal
+valid,normal,5.png,850,506,128,128,/content/processed_dataset/valid/normal/5.png,Normal
+valid,normal,8 - Copy (3).png,800,577,128,128,/content/processed_dataset/valid/normal/8 - Copy (3).png,Normal
+valid,normal,003828_02_01_174.png,512,512,128,128,/content/processed_dataset/valid/normal/003828_02_01_174.png,Normal
+valid,normal,6 - Copy.png,581,476,128,128,/content/processed_dataset/valid/normal/6 - Copy.png,Normal
+valid,normal,6 - Copy (2) - Copy.png,581,476,128,128,/content/processed_dataset/valid/normal/6 - Copy (2) - Copy.png,Normal
+valid,normal,7 - Copy (3).png,940,627,128,128,/content/processed_dataset/valid/normal/7 - Copy (3).png,Normal
+valid,normal,4 (2).png,617,481,128,128,/content/processed_dataset/valid/normal/4 (2).png,Normal
+valid,normal,004007_01_01_519.png,512,512,128,128,/content/processed_dataset/valid/normal/004007_01_01_519.png,Normal
+valid,normal,6 - Copy (3).png,800,552,128,128,/content/processed_dataset/valid/normal/6 - Copy (3).png,Normal
+valid,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000118 (5).png,410,231,128,128,/content/processed_dataset/valid/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000118 (5).png,Squamous Cell Carcinoma
+valid,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000110 (6).png,350,265,128,128,/content/processed_dataset/valid/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000110 (6).png,Squamous Cell Carcinoma
+valid,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000117 (6).png,363,245,128,128,/content/processed_dataset/valid/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000117 (6).png,Squamous Cell Carcinoma
+valid,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000108 (3).png,438,256,128,128,/content/processed_dataset/valid/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000108 (3).png,Squamous Cell Carcinoma
+valid,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000114 (4).png,401,241,128,128,/content/processed_dataset/valid/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000114 (4).png,Squamous Cell Carcinoma
+valid,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000115 (2).png,438,284,128,128,/content/processed_dataset/valid/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000115 (2).png,Squamous Cell Carcinoma
+valid,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000115 (5).png,403,263,128,128,/content/processed_dataset/valid/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000115 (5).png,Squamous Cell Carcinoma
+valid,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000119 (5).png,379,266,128,128,/content/processed_dataset/valid/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000119 (5).png,Squamous Cell Carcinoma
+valid,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000112.png,392,248,128,128,/content/processed_dataset/valid/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000112.png,Squamous Cell Carcinoma
+valid,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000116 (2).png,423,308,128,128,/content/processed_dataset/valid/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000116 (2).png,Squamous Cell Carcinoma
+valid,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000114 (6).png,324,265,128,128,/content/processed_dataset/valid/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000114 (6).png,Squamous Cell Carcinoma
+valid,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000119.png,368,236,128,128,/content/processed_dataset/valid/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000119.png,Squamous Cell Carcinoma
+valid,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000118 (4).png,378,295,128,128,/content/processed_dataset/valid/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000118 (4).png,Squamous Cell Carcinoma
+valid,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000111.png,350,248,128,128,/content/processed_dataset/valid/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000111.png,Squamous Cell Carcinoma
+valid,squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa,000117 (4).png,440,271,128,128,/content/processed_dataset/valid/squamous.cell.carcinoma_left.hilum_T1_N2_M0_IIIa/000117 (4).png,Squamous Cell Carcinoma
